@@ -1,0 +1,6430 @@
+16:50:40 [INFO] V-Saver starting...
+16:50:40 [INFO] Client ID: CLIENT001
+16:50:43 [INFO] ==================================================
+16:50:43 [INFO] Sync started — 2026-03-03 16:50:43
+16:50:43 [INFO] Client ID: CLIENT001
+16:50:51 [INFO] DB connected.
+16:50:51 [INFO] Connected to DB and API.
+16:50:51 [INFO] Debtors: fetched 20524 rows
+16:50:51 [INFO]   Truncated 3000 records for client_id='CLIENT001' from https://vsaverapi.imcbs.com/api/debtors/truncate/
+16:50:52 [ERROR]   API error 500 batch 2 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:50:52 [WARNING]   Retrying batch 2 with reduced size 250...
+16:50:52 [ERROR]   API error 500 batch 1 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:50:52 [WARNING]   Retrying batch 1 with reduced size 250...
+16:50:58 [ERROR]   API error 500 batch 2 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:50:58 [WARNING]   Retrying batch 2 with reduced size 125...
+16:50:58 [ERROR]   API error 500 batch 1 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:50:58 [WARNING]   Retrying batch 1 with reduced size 125...
+16:51:04 [ERROR]   API error 500 batch 2 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:04 [ERROR]   Batch 2 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:51:04 [ERROR]   API error 500 batch 1 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:04 [ERROR]   Batch 1 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:51:05 [ERROR]   API error 500 batch 3 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:05 [WARNING]   Retrying batch 3 with reduced size 250...
+16:51:05 [ERROR]   API error 500 batch 4 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:05 [WARNING]   Retrying batch 4 with reduced size 250...
+16:51:11 [ERROR]   API error 500 batch 3 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:11 [WARNING]   Retrying batch 3 with reduced size 125...
+16:51:11 [ERROR]   API error 500 batch 4 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:11 [WARNING]   Retrying batch 4 with reduced size 125...
+16:51:16 [ERROR]   API error 500 batch 3 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:16 [ERROR]   API error 500 batch 4 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:16 [ERROR]   Batch 3 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:51:16 [ERROR]   Batch 4 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:51:17 [ERROR]   API error 500 batch 5 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:17 [WARNING]   Retrying batch 5 with reduced size 250...
+16:51:17 [ERROR]   API error 500 batch 6 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:17 [WARNING]   Retrying batch 6 with reduced size 250...
+16:51:23 [ERROR]   API error 500 batch 6 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:23 [WARNING]   Retrying batch 6 with reduced size 125...
+16:51:23 [ERROR]   API error 500 batch 5 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:23 [WARNING]   Retrying batch 5 with reduced size 125...
+16:51:29 [ERROR]   API error 500 batch 5 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:29 [ERROR]   Batch 5 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:51:29 [ERROR]   API error 500 batch 6 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:29 [ERROR]   Batch 6 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:51:30 [ERROR]   API error 500 batch 7 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:30 [WARNING]   Retrying batch 7 with reduced size 250...
+16:51:30 [ERROR]   API error 500 batch 8 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:30 [WARNING]   Retrying batch 8 with reduced size 250...
+16:51:35 [ERROR]   API error 500 batch 8 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:35 [ERROR]   API error 500 batch 7 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:35 [WARNING]   Retrying batch 8 with reduced size 125...
+16:51:35 [WARNING]   Retrying batch 7 with reduced size 125...
+16:51:41 [ERROR]   API error 500 batch 8 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:41 [ERROR]   Batch 8 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:51:41 [ERROR]   API error 500 batch 7 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:41 [ERROR]   Batch 7 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:51:42 [ERROR]   API error 500 batch 9 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:42 [WARNING]   Retrying batch 9 with reduced size 250...
+16:51:42 [ERROR]   API error 500 batch 10 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:42 [WARNING]   Retrying batch 10 with reduced size 250...
+16:51:48 [ERROR]   API error 500 batch 9 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:48 [WARNING]   Retrying batch 9 with reduced size 125...
+16:51:48 [ERROR]   API error 500 batch 10 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:48 [WARNING]   Retrying batch 10 with reduced size 125...
+16:51:56 [ERROR]   API error 500 batch 9 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:56 [ERROR]   Batch 9 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:51:56 [ERROR]   API error 500 batch 10 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:56 [ERROR]   Batch 10 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:51:57 [ERROR]   API error 500 batch 11 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:57 [WARNING]   Retrying batch 11 with reduced size 250...
+16:51:57 [ERROR]   API error 500 batch 12 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:51:57 [WARNING]   Retrying batch 12 with reduced size 250...
+16:52:02 [ERROR]   API error 500 batch 11 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:02 [WARNING]   Retrying batch 11 with reduced size 125...
+16:52:02 [ERROR]   API error 500 batch 12 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:02 [WARNING]   Retrying batch 12 with reduced size 125...
+16:52:08 [ERROR]   API error 500 batch 11 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:08 [ERROR]   Batch 11 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:52:08 [ERROR]   API error 500 batch 12 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:08 [ERROR]   Batch 12 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:52:09 [ERROR]   API error 500 batch 13 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:09 [WARNING]   Retrying batch 13 with reduced size 250...
+16:52:09 [ERROR]   API error 500 batch 14 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:09 [WARNING]   Retrying batch 14 with reduced size 250...
+16:52:15 [ERROR]   API error 500 batch 13 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:15 [WARNING]   Retrying batch 13 with reduced size 125...
+16:52:15 [ERROR]   API error 500 batch 14 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:15 [WARNING]   Retrying batch 14 with reduced size 125...
+16:52:21 [ERROR]   API error 500 batch 13 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:21 [ERROR]   Batch 13 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:52:21 [ERROR]   API error 500 batch 14 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:21 [ERROR]   Batch 14 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:52:21 [ERROR]   API error 500 batch 15 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:21 [WARNING]   Retrying batch 15 with reduced size 250...
+16:52:21 [ERROR]   API error 500 batch 16 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:21 [WARNING]   Retrying batch 16 with reduced size 250...
+16:52:30 [ERROR]   API error 500 batch 16 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:30 [WARNING]   Retrying batch 16 with reduced size 125...
+16:52:30 [ERROR]   API error 500 batch 15 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:30 [WARNING]   Retrying batch 15 with reduced size 125...
+16:52:36 [ERROR]   API error 500 batch 15 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:36 [ERROR]   API error 500 batch 16 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:36 [ERROR]   Batch 15 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:52:36 [ERROR]   Batch 16 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:52:37 [ERROR]   API error 500 batch 17 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:37 [WARNING]   Retrying batch 17 with reduced size 250...
+16:52:37 [ERROR]   API error 500 batch 18 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:37 [WARNING]   Retrying batch 18 with reduced size 250...
+16:52:43 [ERROR]   API error 500 batch 17 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:43 [WARNING]   Retrying batch 17 with reduced size 125...
+16:52:43 [ERROR]   API error 500 batch 18 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:43 [WARNING]   Retrying batch 18 with reduced size 125...
+16:52:49 [ERROR]   API error 500 batch 17 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:49 [ERROR]   Batch 17 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:52:49 [ERROR]   API error 500 batch 18 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:49 [ERROR]   Batch 18 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:52:50 [ERROR]   API error 500 batch 19 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:50 [WARNING]   Retrying batch 19 with reduced size 250...
+16:52:50 [ERROR]   API error 500 batch 20 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:50 [WARNING]   Retrying batch 20 with reduced size 250...
+16:52:55 [ERROR]   API error 500 batch 19 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:55 [WARNING]   Retrying batch 19 with reduced size 125...
+16:52:55 [ERROR]   API error 500 batch 20 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:52:55 [WARNING]   Retrying batch 20 with reduced size 125...
+16:53:01 [ERROR]   API error 500 batch 20 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:01 [ERROR]   API error 500 batch 19 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:01 [ERROR]   Batch 20 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:53:01 [ERROR]   Batch 19 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:53:05 [ERROR]   API error 500 batch 21 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:05 [WARNING]   Retrying batch 21 with reduced size 250...
+16:53:05 [ERROR]   API error 500 batch 22 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:05 [WARNING]   Retrying batch 22 with reduced size 250...
+16:53:11 [ERROR]   API error 500 batch 21 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:11 [WARNING]   Retrying batch 21 with reduced size 125...
+16:53:11 [ERROR]   API error 500 batch 22 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:11 [WARNING]   Retrying batch 22 with reduced size 125...
+16:53:16 [ERROR]   API error 500 batch 21 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:16 [ERROR]   API error 500 batch 22 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:16 [ERROR]   Batch 21 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:53:16 [ERROR]   Batch 22 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:53:17 [ERROR]   API error 500 batch 23 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:17 [ERROR]   API error 500 batch 24 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:17 [WARNING]   Retrying batch 23 with reduced size 250...
+16:53:17 [WARNING]   Retrying batch 24 with reduced size 250...
+16:53:23 [ERROR]   API error 500 batch 24 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:23 [WARNING]   Retrying batch 24 with reduced size 125...
+16:53:23 [ERROR]   API error 500 batch 23 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:23 [WARNING]   Retrying batch 23 with reduced size 125...
+16:53:29 [ERROR]   API error 500 batch 24 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:29 [ERROR]   Batch 24 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:53:29 [ERROR]   API error 500 batch 23 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:29 [ERROR]   Batch 23 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:53:30 [ERROR]   API error 500 batch 25 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:30 [WARNING]   Retrying batch 25 with reduced size 250...
+16:53:30 [ERROR]   API error 500 batch 26 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:30 [WARNING]   Retrying batch 26 with reduced size 250...
+16:53:35 [ERROR]   API error 500 batch 25 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:35 [WARNING]   Retrying batch 25 with reduced size 125...
+16:53:38 [ERROR]   API error 500 batch 26 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:38 [WARNING]   Retrying batch 26 with reduced size 125...
+16:53:41 [ERROR]   API error 500 batch 25 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:41 [ERROR]   Batch 25 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:53:42 [ERROR]   API error 500 batch 27 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:42 [WARNING]   Retrying batch 27 with reduced size 250...
+16:53:44 [ERROR]   API error 500 batch 26 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:44 [ERROR]   Batch 26 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:53:45 [ERROR]   API error 500 batch 28 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:45 [WARNING]   Retrying batch 28 with reduced size 250...
+16:53:48 [ERROR]   API error 500 batch 27 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:48 [WARNING]   Retrying batch 27 with reduced size 125...
+16:53:51 [ERROR]   API error 500 batch 28 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:51 [WARNING]   Retrying batch 28 with reduced size 125...
+16:53:56 [ERROR]   API error 500 batch 27 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:57 [ERROR]   API error 500 batch 28 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:57 [ERROR]   Batch 27 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:53:57 [ERROR]   Batch 28 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:53:57 [ERROR]   API error 500 batch 30 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:57 [WARNING]   Retrying batch 30 with reduced size 250...
+16:53:57 [ERROR]   API error 500 batch 29 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:53:57 [WARNING]   Retrying batch 29 with reduced size 250...
+16:54:03 [ERROR]   API error 500 batch 30 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:03 [WARNING]   Retrying batch 30 with reduced size 125...
+16:54:03 [ERROR]   API error 500 batch 29 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:03 [WARNING]   Retrying batch 29 with reduced size 125...
+16:54:09 [ERROR]   API error 500 batch 29 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:09 [ERROR]   Batch 29 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:54:09 [ERROR]   API error 500 batch 30 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:09 [ERROR]   Batch 30 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:54:10 [ERROR]   API error 500 batch 31 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:10 [WARNING]   Retrying batch 31 with reduced size 250...
+16:54:10 [ERROR]   API error 500 batch 32 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:10 [WARNING]   Retrying batch 32 with reduced size 250...
+16:54:16 [ERROR]   API error 500 batch 32 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:16 [WARNING]   Retrying batch 32 with reduced size 125...
+16:54:16 [ERROR]   API error 500 batch 31 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:16 [WARNING]   Retrying batch 31 with reduced size 125...
+16:54:23 [ERROR]   API error 500 batch 31 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:23 [ERROR]   Batch 31 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:54:23 [ERROR]   API error 500 batch 32 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:23 [ERROR]   Batch 32 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:54:23 [ERROR]   API error 500 batch 33 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:23 [WARNING]   Retrying batch 33 with reduced size 250...
+16:54:23 [ERROR]   API error 500 batch 34 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:23 [WARNING]   Retrying batch 34 with reduced size 250...
+16:54:27 [INFO] V-Saver exited.
+16:54:31 [ERROR]   API error 500 batch 33 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:31 [WARNING]   Retrying batch 33 with reduced size 125...
+16:54:31 [ERROR]   API error 500 batch 34 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:31 [WARNING]   Retrying batch 34 with reduced size 125...
+16:54:37 [ERROR]   API error 500 batch 34 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:37 [ERROR]   Batch 34 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:54:37 [ERROR]   API error 500 batch 33 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:54:37 [ERROR]   Batch 33 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:54:38 [ERROR]   Batch 36 failed: main thread is not in main loop
+16:54:38 [ERROR]   Batch 35 failed: main thread is not in main loop
+16:54:39 [ERROR]   Batch 37 failed: main thread is not in main loop
+16:54:39 [ERROR]   Batch 38 failed: main thread is not in main loop
+16:54:40 [ERROR]   Batch 40 failed: main thread is not in main loop
+16:54:40 [ERROR]   Batch 39 failed: main thread is not in main loop
+16:54:42 [ERROR]   Batch 41 failed: main thread is not in main loop
+16:54:42 [ERROR]   Batch 42 failed: main thread is not in main loop
+16:55:55 [INFO] V-Saver starting...
+16:55:55 [INFO] Client ID: CLIENT001
+16:55:59 [INFO] ==================================================
+16:55:59 [INFO] Sync started — 2026-03-03 16:55:59
+16:55:59 [INFO] Client ID: CLIENT001
+16:56:00 [INFO] DB connected.
+16:56:00 [INFO] Connected to DB and API.
+16:56:00 [INFO] Debtors: fetched 20524 rows
+16:56:01 [INFO]   Truncated 0 records for client_id='CLIENT001' from https://vsaverapi.imcbs.com/api/debtors/truncate/
+16:56:02 [ERROR]   API error 500 batch 2 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:02 [WARNING]   Retrying batch 2 with reduced size 1000...
+16:56:02 [ERROR]   API error 500 batch 3 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:02 [WARNING]   Retrying batch 3 with reduced size 1000...
+16:56:02 [ERROR]   API error 500 batch 1 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:02 [WARNING]   Retrying batch 1 with reduced size 1000...
+16:56:02 [ERROR]   API error 500 batch 4 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:02 [WARNING]   Retrying batch 4 with reduced size 1000...
+16:56:08 [ERROR]   API error 500 batch 2 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:08 [WARNING]   Retrying batch 2 with reduced size 500...
+16:56:08 [ERROR]   API error 500 batch 3 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:08 [WARNING]   Retrying batch 3 with reduced size 500...
+16:56:08 [ERROR]   API error 500 batch 1 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:08 [WARNING]   Retrying batch 1 with reduced size 500...
+16:56:08 [ERROR]   API error 500 batch 4 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:08 [WARNING]   Retrying batch 4 with reduced size 500...
+16:56:16 [ERROR]   API error 500 batch 4 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:16 [ERROR]   Batch 4 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:56:16 [ERROR]   API error 500 batch 2 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:16 [ERROR]   Batch 2 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:56:16 [ERROR]   API error 500 batch 3 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:16 [ERROR]   Batch 3 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:56:16 [ERROR]   API error 500 batch 1 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:16 [ERROR]   Batch 1 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:56:18 [ERROR]   API error 500 batch 5 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:18 [WARNING]   Retrying batch 5 with reduced size 1000...
+16:56:18 [ERROR]   API error 500 batch 6 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:18 [WARNING]   Retrying batch 6 with reduced size 1000...
+16:56:18 [ERROR]   API error 500 batch 7 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:18 [WARNING]   Retrying batch 7 with reduced size 1000...
+16:56:18 [ERROR]   API error 500 batch 8 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:18 [WARNING]   Retrying batch 8 with reduced size 1000...
+16:56:24 [ERROR]   API error 500 batch 5 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:24 [WARNING]   Retrying batch 5 with reduced size 500...
+16:56:24 [ERROR]   API error 500 batch 6 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:24 [WARNING]   Retrying batch 6 with reduced size 500...
+16:56:24 [ERROR]   API error 500 batch 7 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:24 [WARNING]   Retrying batch 7 with reduced size 500...
+16:56:24 [ERROR]   API error 500 batch 8 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:24 [WARNING]   Retrying batch 8 with reduced size 500...
+16:56:29 [ERROR]   API error 500 batch 5 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:29 [ERROR]   Batch 5 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:56:30 [ERROR]   API error 500 batch 7 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:30 [ERROR]   Batch 7 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:56:30 [ERROR]   API error 500 batch 6 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:30 [ERROR]   Batch 6 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:56:30 [ERROR]   API error 500 batch 8 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:30 [ERROR]   Batch 8 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:56:30 [ERROR]   API error 500 batch 9 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:30 [WARNING]   Retrying batch 9 with reduced size 1000...
+16:56:34 [ERROR]   API error 500 batch 11 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:34 [WARNING]   Retrying batch 11 with reduced size 262...
+16:56:34 [ERROR]   API error 500 batch 10 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:34 [WARNING]   Retrying batch 10 with reduced size 1000...
+16:56:36 [ERROR]   API error 500 batch 9 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:36 [WARNING]   Retrying batch 9 with reduced size 500...
+16:56:39 [ERROR]   API error 500 batch 11 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:39 [WARNING]   Retrying batch 11 with reduced size 131...
+16:56:40 [ERROR]   API error 500 batch 10 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:40 [WARNING]   Retrying batch 10 with reduced size 500...
+16:56:42 [ERROR]   API error 500 batch 9 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:42 [ERROR]   Batch 9 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:56:45 [ERROR]   API error 500 batch 11 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:45 [ERROR]   Batch 11 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:56:45 [ERROR]   API error 500 batch 10 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:45 [ERROR]   Batch 10 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:56:45 [ERROR] Debtors ERROR: 11 batch(es) failed: Batch 4: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+16:56:45 [INFO] Firm Info: fetched 1 rows
+16:56:46 [INFO]   Truncated 1 records for client_id='CLIENT001' from https://vsaverapi.imcbs.com/api/misel/truncate/
+16:56:47 [INFO] Firm Info: created=1 updated=0 (1.2s)
+16:56:47 [INFO] Invoices: fetched 17484 rows
+16:56:48 [INFO]   Truncated 17484 records for client_id='CLIENT001' from https://vsaverapi.imcbs.com/api/invoices/truncate/
+16:56:51 [ERROR]   API error 500 batch 1 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:51 [WARNING]   Retrying batch 1 with reduced size 1000...
+16:56:51 [ERROR]   API error 500 batch 4 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:51 [WARNING]   Retrying batch 4 with reduced size 1000...
+16:56:51 [ERROR]   API error 500 batch 3 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:51 [WARNING]   Retrying batch 3 with reduced size 1000...
+16:56:51 [ERROR]   API error 500 batch 2 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:51 [WARNING]   Retrying batch 2 with reduced size 1000...
+16:56:57 [ERROR]   API error 500 batch 4 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:57 [WARNING]   Retrying batch 4 with reduced size 500...
+16:56:58 [ERROR]   API error 500 batch 1 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:58 [WARNING]   Retrying batch 1 with reduced size 500...
+16:56:58 [ERROR]   API error 500 batch 2 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:58 [WARNING]   Retrying batch 2 with reduced size 500...
+16:56:58 [ERROR]   API error 500 batch 3 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:56:58 [WARNING]   Retrying batch 3 with reduced size 500...
+16:57:03 [ERROR]   API error 500 batch 4 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:03 [ERROR]   Batch 4 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+16:57:04 [ERROR]   API error 500 batch 1 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:04 [ERROR]   Batch 1 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+16:57:04 [ERROR]   API error 500 batch 2 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:04 [ERROR]   Batch 2 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+16:57:04 [ERROR]   API error 500 batch 3 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:04 [ERROR]   Batch 3 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+16:57:04 [ERROR]   API error 500 batch 5 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:04 [WARNING]   Retrying batch 5 with reduced size 1000...
+16:57:05 [ERROR]   API error 500 batch 7 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:05 [WARNING]   Retrying batch 7 with reduced size 1000...
+16:57:05 [ERROR]   API error 500 batch 8 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:05 [WARNING]   Retrying batch 8 with reduced size 1000...
+16:57:08 [ERROR]   API error 500 batch 6 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:08 [WARNING]   Retrying batch 6 with reduced size 1000...
+16:57:10 [ERROR]   API error 500 batch 5 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:10 [WARNING]   Retrying batch 5 with reduced size 500...
+16:57:10 [ERROR]   API error 500 batch 7 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:10 [WARNING]   Retrying batch 7 with reduced size 500...
+16:57:11 [ERROR]   API error 500 batch 8 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:11 [WARNING]   Retrying batch 8 with reduced size 500...
+16:57:14 [ERROR]   API error 500 batch 6 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:14 [WARNING]   Retrying batch 6 with reduced size 500...
+16:57:16 [ERROR]   API error 500 batch 5 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:16 [ERROR]   Batch 5 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+16:57:16 [ERROR]   API error 500 batch 7 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:16 [ERROR]   Batch 7 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+16:57:17 [ERROR]   API error 500 batch 8 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:17 [ERROR]   Batch 8 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+16:57:17 [ERROR]   API error 500 batch 9 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:17 [WARNING]   Retrying batch 9 with reduced size 742...
+16:57:20 [ERROR]   API error 500 batch 6 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:20 [ERROR]   Batch 6 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+16:57:22 [ERROR]   API error 500 batch 9 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:22 [WARNING]   Retrying batch 9 with reduced size 371...
+16:57:28 [ERROR]   API error 500 batch 9 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+16:57:28 [ERROR]   Batch 9 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+16:57:28 [ERROR] Invoices ERROR: 9 batch(es) failed: Batch 4: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+16:57:28 [INFO] Sync finished in 89.2s. OK=False
+16:57:28 [INFO] ==================================================
+16:59:59 [INFO] V-Saver exited.
+17:00:25 [INFO] V-Saver starting...
+17:00:25 [INFO] Client ID: CLIENT001
+17:00:35 [INFO] ==================================================
+17:00:35 [INFO] Sync started — 2026-03-03 17:00:35
+17:00:35 [INFO] Client ID: CLIENT001
+17:00:39 [INFO] DB connected.
+17:00:39 [INFO] Connected to DB and API.
+17:00:39 [INFO] Debtors: fetched 20524 rows
+17:00:40 [INFO]   Truncated 0 records for client_id='CLIENT001' from https://vsaverapi.imcbs.com/api/debtors/truncate/
+17:00:41 [ERROR]   API error 500 batch 1 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:41 [WARNING]   Retrying batch 1 with reduced size 1000...
+17:00:41 [ERROR]   API error 500 batch 3 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:41 [WARNING]   Retrying batch 3 with reduced size 1000...
+17:00:41 [ERROR]   API error 500 batch 2 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:41 [WARNING]   Retrying batch 2 with reduced size 1000...
+17:00:41 [ERROR]   API error 500 batch 4 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:41 [WARNING]   Retrying batch 4 with reduced size 1000...
+17:00:47 [ERROR]   API error 500 batch 3 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:47 [WARNING]   Retrying batch 3 with reduced size 500...
+17:00:47 [ERROR]   API error 500 batch 1 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:47 [WARNING]   Retrying batch 1 with reduced size 500...
+17:00:47 [ERROR]   API error 500 batch 2 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:47 [WARNING]   Retrying batch 2 with reduced size 500...
+17:00:47 [ERROR]   API error 500 batch 4 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:47 [WARNING]   Retrying batch 4 with reduced size 500...
+17:00:53 [ERROR]   API error 500 batch 3 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:53 [ERROR]   Batch 3 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:00:53 [ERROR]   API error 500 batch 1 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:53 [ERROR]   Batch 1 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:00:53 [ERROR]   API error 500 batch 2 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:53 [ERROR]   Batch 2 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:00:53 [ERROR]   API error 500 batch 4 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:53 [ERROR]   Batch 4 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:00:57 [ERROR]   API error 500 batch 6 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:57 [WARNING]   Retrying batch 6 with reduced size 1000...
+17:00:57 [ERROR]   API error 500 batch 5 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:57 [WARNING]   Retrying batch 5 with reduced size 1000...
+17:00:57 [ERROR]   API error 500 batch 7 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:57 [WARNING]   Retrying batch 7 with reduced size 1000...
+17:00:57 [ERROR]   API error 500 batch 8 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:00:57 [WARNING]   Retrying batch 8 with reduced size 1000...
+17:01:03 [ERROR]   API error 500 batch 6 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:03 [WARNING]   Retrying batch 6 with reduced size 500...
+17:01:03 [ERROR]   API error 500 batch 7 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:03 [WARNING]   Retrying batch 7 with reduced size 500...
+17:01:03 [ERROR]   API error 500 batch 5 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:03 [WARNING]   Retrying batch 5 with reduced size 500...
+17:01:03 [ERROR]   API error 500 batch 8 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:03 [WARNING]   Retrying batch 8 with reduced size 500...
+17:01:09 [ERROR]   API error 500 batch 5 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:09 [ERROR]   Batch 5 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:01:09 [ERROR]   API error 500 batch 7 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:09 [ERROR]   Batch 7 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:01:09 [ERROR]   API error 500 batch 6 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:09 [ERROR]   Batch 6 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:01:09 [ERROR]   API error 500 batch 8 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:09 [ERROR]   Batch 8 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:01:10 [ERROR]   API error 500 batch 11 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:10 [WARNING]   Retrying batch 11 with reduced size 262...
+17:01:10 [ERROR]   API error 500 batch 9 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:10 [WARNING]   Retrying batch 9 with reduced size 1000...
+17:01:10 [ERROR]   API error 500 batch 10 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:10 [WARNING]   Retrying batch 10 with reduced size 1000...
+17:01:16 [ERROR]   API error 500 batch 11 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:16 [WARNING]   Retrying batch 11 with reduced size 131...
+17:01:16 [ERROR]   API error 500 batch 9 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:16 [WARNING]   Retrying batch 9 with reduced size 500...
+17:01:16 [ERROR]   API error 500 batch 10 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:16 [WARNING]   Retrying batch 10 with reduced size 500...
+17:01:22 [ERROR]   API error 500 batch 11 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:22 [ERROR]   Batch 11 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:01:22 [ERROR]   API error 500 batch 10 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:22 [ERROR]   API error 500 batch 9 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:22 [ERROR]   Batch 10 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:01:22 [ERROR]   Batch 9 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:01:22 [ERROR] Debtors ERROR: 11 batch(es) failed: Batch 3: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:01:22 [INFO] Firm Info: fetched 1 rows
+17:01:23 [INFO]   Truncated 1 records for client_id='CLIENT001' from https://vsaverapi.imcbs.com/api/misel/truncate/
+17:01:24 [INFO] Firm Info: created=1 updated=0 (1.2s)
+17:01:24 [INFO] Invoices: fetched 17484 rows
+17:01:25 [INFO]   Truncated 0 records for client_id='CLIENT001' from https://vsaverapi.imcbs.com/api/invoices/truncate/
+17:01:26 [ERROR]   API error 500 batch 2 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:26 [WARNING]   Retrying batch 2 with reduced size 1000...
+17:01:26 [ERROR]   API error 500 batch 1 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:26 [WARNING]   Retrying batch 1 with reduced size 1000...
+17:01:26 [ERROR]   API error 500 batch 3 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:26 [WARNING]   Retrying batch 3 with reduced size 1000...
+17:01:26 [ERROR]   API error 500 batch 4 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:26 [WARNING]   Retrying batch 4 with reduced size 1000...
+17:01:34 [ERROR]   API error 500 batch 3 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:34 [WARNING]   Retrying batch 3 with reduced size 500...
+17:01:34 [ERROR]   API error 500 batch 4 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:34 [WARNING]   Retrying batch 4 with reduced size 500...
+17:01:35 [ERROR]   API error 500 batch 1 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:35 [WARNING]   Retrying batch 1 with reduced size 500...
+17:01:35 [ERROR]   API error 500 batch 2 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:35 [WARNING]   Retrying batch 2 with reduced size 500...
+17:01:41 [ERROR]   API error 500 batch 3 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:41 [ERROR]   Batch 3 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:01:41 [ERROR]   API error 500 batch 4 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:41 [ERROR]   Batch 4 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:01:41 [ERROR]   API error 500 batch 1 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:41 [ERROR]   Batch 1 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:01:41 [ERROR]   API error 500 batch 2 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:41 [ERROR]   Batch 2 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:01:42 [ERROR]   API error 500 batch 5 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:42 [WARNING]   Retrying batch 5 with reduced size 1000...
+17:01:42 [ERROR]   API error 500 batch 7 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:42 [WARNING]   Retrying batch 7 with reduced size 1000...
+17:01:42 [ERROR]   API error 500 batch 6 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:42 [WARNING]   Retrying batch 6 with reduced size 1000...
+17:01:42 [ERROR]   API error 500 batch 8 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:42 [WARNING]   Retrying batch 8 with reduced size 1000...
+17:01:48 [ERROR]   API error 500 batch 5 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:48 [WARNING]   Retrying batch 5 with reduced size 500...
+17:01:48 [ERROR]   API error 500 batch 7 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:48 [WARNING]   Retrying batch 7 with reduced size 500...
+17:01:48 [ERROR]   API error 500 batch 8 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:48 [WARNING]   Retrying batch 8 with reduced size 500...
+17:01:48 [ERROR]   API error 500 batch 6 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:48 [WARNING]   Retrying batch 6 with reduced size 500...
+17:01:54 [ERROR]   API error 500 batch 5 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:54 [ERROR]   Batch 5 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:01:54 [ERROR]   API error 500 batch 7 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:54 [ERROR]   Batch 7 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:01:54 [ERROR]   API error 500 batch 6 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:54 [ERROR]   Batch 6 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:01:54 [ERROR]   API error 500 batch 8 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:54 [ERROR]   Batch 8 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:01:55 [ERROR]   API error 500 batch 9 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:01:55 [WARNING]   Retrying batch 9 with reduced size 742...
+17:02:00 [ERROR]   API error 500 batch 9 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:02:00 [WARNING]   Retrying batch 9 with reduced size 371...
+17:02:06 [ERROR]   API error 500 batch 9 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:02:06 [ERROR]   Batch 9 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:02:06 [ERROR] Invoices ERROR: 9 batch(es) failed: Batch 3: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:02:06 [INFO] Sync finished in 91.4s. OK=False
+17:02:06 [INFO] ==================================================
+17:05:06 [INFO] V-Saver exited.
+17:05:15 [INFO] V-Saver starting...
+17:05:15 [INFO] Client ID: CLIENT001
+17:05:21 [INFO] ==================================================
+17:05:21 [INFO] Sync started — 2026-03-03 17:05:21
+17:05:21 [INFO] Client ID: CLIENT001
+17:05:22 [INFO] DB connected.
+17:05:22 [INFO] Connected to DB and API.
+17:05:22 [INFO] Debtors: fetched 20524 rows
+17:05:22 [INFO]   Truncated 0 records for client_id='CLIENT001' from https://vsaverapi.imcbs.com/api/debtors/truncate/
+17:05:24 [ERROR]   API error 500 batch 4 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:24 [WARNING]   Retrying batch 4 with reduced size 1000...
+17:05:24 [ERROR]   API error 500 batch 2 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:24 [WARNING]   Retrying batch 2 with reduced size 1000...
+17:05:24 [ERROR]   API error 500 batch 1 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:24 [WARNING]   Retrying batch 1 with reduced size 1000...
+17:05:24 [ERROR]   API error 500 batch 3 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:24 [WARNING]   Retrying batch 3 with reduced size 1000...
+17:05:30 [ERROR]   API error 500 batch 2 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:30 [WARNING]   Retrying batch 2 with reduced size 500...
+17:05:30 [ERROR]   API error 500 batch 4 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:30 [WARNING]   Retrying batch 4 with reduced size 500...
+17:05:30 [ERROR]   API error 500 batch 3 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:30 [WARNING]   Retrying batch 3 with reduced size 500...
+17:05:30 [ERROR]   API error 500 batch 1 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:30 [WARNING]   Retrying batch 1 with reduced size 500...
+17:05:36 [ERROR]   API error 500 batch 4 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:36 [ERROR]   Batch 4 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:05:36 [ERROR]   API error 500 batch 1 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:36 [ERROR]   Batch 1 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:05:36 [ERROR]   API error 500 batch 3 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:36 [ERROR]   Batch 3 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:05:36 [ERROR]   API error 500 batch 2 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:36 [ERROR]   Batch 2 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:05:38 [ERROR]   API error 500 batch 6 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:38 [WARNING]   Retrying batch 6 with reduced size 1000...
+17:05:38 [ERROR]   API error 500 batch 5 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:38 [WARNING]   Retrying batch 5 with reduced size 1000...
+17:05:38 [ERROR]   API error 500 batch 8 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:38 [WARNING]   Retrying batch 8 with reduced size 1000...
+17:05:38 [ERROR]   API error 500 batch 7 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:38 [WARNING]   Retrying batch 7 with reduced size 1000...
+17:05:44 [ERROR]   API error 500 batch 6 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:44 [WARNING]   Retrying batch 6 with reduced size 500...
+17:05:44 [ERROR]   API error 500 batch 5 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:44 [WARNING]   Retrying batch 5 with reduced size 500...
+17:05:44 [ERROR]   API error 500 batch 8 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:44 [WARNING]   Retrying batch 8 with reduced size 500...
+17:05:44 [ERROR]   API error 500 batch 7 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:44 [WARNING]   Retrying batch 7 with reduced size 500...
+17:05:50 [ERROR]   API error 500 batch 6 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:50 [ERROR]   Batch 6 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:05:50 [ERROR]   API error 500 batch 5 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:50 [ERROR]   Batch 5 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:05:50 [ERROR]   API error 500 batch 8 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:50 [ERROR]   Batch 8 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:05:50 [ERROR]   API error 500 batch 7 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:50 [ERROR]   Batch 7 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:05:54 [ERROR]   API error 500 batch 11 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:54 [WARNING]   Retrying batch 11 with reduced size 262...
+17:05:54 [ERROR]   API error 500 batch 10 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:54 [WARNING]   Retrying batch 10 with reduced size 1000...
+17:05:55 [ERROR]   API error 500 batch 9 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:05:55 [WARNING]   Retrying batch 9 with reduced size 1000...
+17:06:00 [ERROR]   API error 500 batch 11 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:00 [WARNING]   Retrying batch 11 with reduced size 131...
+17:06:00 [ERROR]   API error 500 batch 10 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:00 [WARNING]   Retrying batch 10 with reduced size 500...
+17:06:01 [ERROR]   API error 500 batch 9 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:01 [WARNING]   Retrying batch 9 with reduced size 500...
+17:06:06 [ERROR]   API error 500 batch 11 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:06 [ERROR]   Batch 11 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:06:06 [ERROR]   API error 500 batch 10 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:06 [ERROR]   Batch 10 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:06:07 [ERROR]   API error 500 batch 9 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:07 [ERROR]   Batch 9 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:06:07 [ERROR] Debtors ERROR: 11 batch(es) failed: Batch 4: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:06:07 [INFO] Firm Info: fetched 1 rows
+17:06:07 [INFO]   Truncated 1 records for client_id='CLIENT001' from https://vsaverapi.imcbs.com/api/misel/truncate/
+17:06:08 [INFO] Firm Info: created=1 updated=0 (1.2s)
+17:06:08 [INFO] Invoices: fetched 17484 rows
+17:06:12 [INFO]   Truncated 0 records for client_id='CLIENT001' from https://vsaverapi.imcbs.com/api/invoices/truncate/
+17:06:13 [ERROR]   API error 500 batch 4 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:13 [WARNING]   Retrying batch 4 with reduced size 1000...
+17:06:13 [ERROR]   API error 500 batch 2 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:13 [WARNING]   Retrying batch 2 with reduced size 1000...
+17:06:13 [ERROR]   API error 500 batch 1 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:13 [WARNING]   Retrying batch 1 with reduced size 1000...
+17:06:13 [ERROR]   API error 500 batch 3 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:13 [WARNING]   Retrying batch 3 with reduced size 1000...
+17:06:19 [ERROR]   API error 500 batch 2 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:19 [WARNING]   Retrying batch 2 with reduced size 500...
+17:06:19 [ERROR]   API error 500 batch 4 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:19 [WARNING]   Retrying batch 4 with reduced size 500...
+17:06:19 [ERROR]   API error 500 batch 1 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:19 [WARNING]   Retrying batch 1 with reduced size 500...
+17:06:19 [ERROR]   API error 500 batch 3 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:19 [WARNING]   Retrying batch 3 with reduced size 500...
+17:06:25 [ERROR]   API error 500 batch 4 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:25 [ERROR]   Batch 4 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:06:25 [ERROR]   API error 500 batch 2 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:25 [ERROR]   Batch 2 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:06:25 [ERROR]   API error 500 batch 1 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:25 [ERROR]   Batch 1 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:06:25 [ERROR]   API error 500 batch 3 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:25 [ERROR]   Batch 3 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:06:26 [ERROR]   API error 500 batch 5 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:26 [WARNING]   Retrying batch 5 with reduced size 1000...
+17:06:26 [ERROR]   API error 500 batch 6 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:26 [WARNING]   Retrying batch 6 with reduced size 1000...
+17:06:26 [ERROR]   API error 500 batch 7 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:26 [WARNING]   Retrying batch 7 with reduced size 1000...
+17:06:26 [ERROR]   API error 500 batch 8 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:26 [WARNING]   Retrying batch 8 with reduced size 1000...
+17:06:32 [ERROR]   API error 500 batch 5 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:32 [WARNING]   Retrying batch 5 with reduced size 500...
+17:06:32 [ERROR]   API error 500 batch 6 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:32 [WARNING]   Retrying batch 6 with reduced size 500...
+17:06:32 [ERROR]   API error 500 batch 8 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:32 [WARNING]   Retrying batch 8 with reduced size 500...
+17:06:32 [ERROR]   API error 500 batch 7 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:32 [WARNING]   Retrying batch 7 with reduced size 500...
+17:06:38 [ERROR]   API error 500 batch 6 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:38 [ERROR]   Batch 6 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:06:38 [ERROR]   API error 500 batch 5 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:38 [ERROR]   Batch 5 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:06:38 [ERROR]   API error 500 batch 8 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:38 [ERROR]   Batch 8 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:06:38 [ERROR]   API error 500 batch 7 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:38 [ERROR]   Batch 7 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:06:39 [ERROR]   API error 500 batch 9 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:39 [WARNING]   Retrying batch 9 with reduced size 742...
+17:06:48 [ERROR]   API error 500 batch 9 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:48 [WARNING]   Retrying batch 9 with reduced size 371...
+17:06:54 [ERROR]   API error 500 batch 9 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:06:54 [ERROR]   Batch 9 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:06:54 [ERROR] Invoices ERROR: 9 batch(es) failed: Batch 4: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:06:54 [INFO] Sync finished in 92.7s. OK=False
+17:06:54 [INFO] ==================================================
+17:08:00 [INFO] V-Saver exited.
+17:08:55 [INFO] V-Saver starting...
+17:08:55 [WARNING] No 'client_id' set in config.json. Add: "client_id": "YOUR_CLIENT_ID"
+17:09:01 [INFO] ==================================================
+17:09:01 [INFO] Sync started — 2026-03-03 17:09:01
+17:09:29 [INFO] ==================================================
+17:09:29 [INFO] Sync started — 2026-03-03 17:09:29
+17:09:41 [INFO] V-Saver exited.
+17:09:48 [INFO] V-Saver starting...
+17:09:48 [INFO] Client ID: CLIENT001
+17:09:53 [INFO] ==================================================
+17:09:53 [INFO] Sync started — 2026-03-03 17:09:53
+17:09:53 [INFO] Client ID: CLIENT001
+17:09:54 [INFO] DB connected.
+17:09:54 [INFO] Connected to DB and API.
+17:09:54 [INFO] Debtors: fetched 20524 rows
+17:09:54 [INFO]   Truncated 0 records for client_id='CLIENT001' from https://vsaverapi.imcbs.com/api/debtors/truncate/
+17:09:55 [ERROR]   API error 500 batch 1 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:09:55 [WARNING]   Retrying batch 1 with reduced size 250...
+17:10:02 [ERROR]   API error 500 batch 1 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:02 [WARNING]   Retrying batch 1 with reduced size 125...
+17:10:08 [ERROR]   API error 500 batch 1 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:08 [ERROR]   Batch 1 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:10:09 [ERROR]   API error 500 batch 2 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:09 [WARNING]   Retrying batch 2 with reduced size 250...
+17:10:14 [ERROR]   API error 500 batch 2 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:14 [WARNING]   Retrying batch 2 with reduced size 125...
+17:10:20 [ERROR]   API error 500 batch 2 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:20 [ERROR]   Batch 2 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:10:21 [ERROR]   API error 500 batch 3 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:21 [WARNING]   Retrying batch 3 with reduced size 250...
+17:10:26 [ERROR]   API error 500 batch 3 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:26 [WARNING]   Retrying batch 3 with reduced size 125...
+17:10:32 [ERROR]   API error 500 batch 3 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:32 [ERROR]   Batch 3 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:10:32 [ERROR]   API error 500 batch 4 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:32 [WARNING]   Retrying batch 4 with reduced size 250...
+17:10:38 [ERROR]   API error 500 batch 4 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:38 [WARNING]   Retrying batch 4 with reduced size 125...
+17:10:44 [ERROR]   API error 500 batch 4 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:44 [ERROR]   Batch 4 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:10:44 [ERROR]   API error 500 batch 5 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:44 [WARNING]   Retrying batch 5 with reduced size 250...
+17:10:50 [ERROR]   API error 500 batch 5 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:50 [WARNING]   Retrying batch 5 with reduced size 125...
+17:10:56 [ERROR]   API error 500 batch 5 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:56 [ERROR]   Batch 5 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:10:56 [ERROR]   API error 500 batch 6 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:10:56 [WARNING]   Retrying batch 6 with reduced size 250...
+17:11:02 [ERROR]   API error 500 batch 6 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:02 [WARNING]   Retrying batch 6 with reduced size 125...
+17:11:08 [ERROR]   API error 500 batch 6 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:08 [ERROR]   Batch 6 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:11:08 [ERROR]   API error 500 batch 7 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:08 [WARNING]   Retrying batch 7 with reduced size 250...
+17:11:14 [ERROR]   API error 500 batch 7 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:14 [WARNING]   Retrying batch 7 with reduced size 125...
+17:11:20 [ERROR]   API error 500 batch 7 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:20 [ERROR]   Batch 7 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:11:20 [ERROR]   API error 500 batch 8 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:20 [WARNING]   Retrying batch 8 with reduced size 250...
+17:11:26 [ERROR]   API error 500 batch 8 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:26 [WARNING]   Retrying batch 8 with reduced size 125...
+17:11:32 [ERROR]   API error 500 batch 8 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:32 [ERROR]   Batch 8 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:11:32 [ERROR]   API error 500 batch 9 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:32 [WARNING]   Retrying batch 9 with reduced size 250...
+17:11:38 [ERROR]   API error 500 batch 9 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:38 [WARNING]   Retrying batch 9 with reduced size 125...
+17:11:44 [ERROR]   API error 500 batch 9 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:44 [ERROR]   Batch 9 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:11:47 [ERROR]   API error 500 batch 10 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:47 [WARNING]   Retrying batch 10 with reduced size 250...
+17:11:52 [ERROR]   API error 500 batch 10 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:52 [WARNING]   Retrying batch 10 with reduced size 125...
+17:11:58 [ERROR]   API error 500 batch 10 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:58 [ERROR]   Batch 10 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:11:59 [ERROR]   API error 500 batch 11 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:11:59 [WARNING]   Retrying batch 11 with reduced size 250...
+17:12:05 [ERROR]   API error 500 batch 11 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:05 [WARNING]   Retrying batch 11 with reduced size 125...
+17:12:11 [ERROR]   API error 500 batch 11 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:11 [ERROR]   Batch 11 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:12:11 [ERROR]   API error 500 batch 12 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:11 [WARNING]   Retrying batch 12 with reduced size 250...
+17:12:17 [ERROR]   API error 500 batch 12 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:17 [WARNING]   Retrying batch 12 with reduced size 125...
+17:12:23 [ERROR]   API error 500 batch 12 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:23 [ERROR]   Batch 12 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:12:23 [ERROR]   API error 500 batch 13 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:23 [WARNING]   Retrying batch 13 with reduced size 250...
+17:12:29 [ERROR]   API error 500 batch 13 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:29 [WARNING]   Retrying batch 13 with reduced size 125...
+17:12:35 [ERROR]   API error 500 batch 13 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:35 [ERROR]   Batch 13 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:12:35 [ERROR]   API error 500 batch 14 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:35 [WARNING]   Retrying batch 14 with reduced size 250...
+17:12:41 [ERROR]   API error 500 batch 14 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:41 [WARNING]   Retrying batch 14 with reduced size 125...
+17:12:47 [ERROR]   API error 500 batch 14 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:47 [ERROR]   Batch 14 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:12:47 [ERROR]   API error 500 batch 15 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:47 [WARNING]   Retrying batch 15 with reduced size 250...
+17:12:53 [ERROR]   API error 500 batch 15 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:53 [WARNING]   Retrying batch 15 with reduced size 125...
+17:12:58 [ERROR]   API error 500 batch 15 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:58 [ERROR]   Batch 15 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:12:59 [ERROR]   API error 500 batch 16 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:12:59 [WARNING]   Retrying batch 16 with reduced size 250...
+17:13:05 [ERROR]   API error 500 batch 16 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:05 [WARNING]   Retrying batch 16 with reduced size 125...
+17:13:10 [ERROR]   API error 500 batch 16 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:10 [ERROR]   Batch 16 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:13:11 [ERROR]   API error 500 batch 17 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:11 [WARNING]   Retrying batch 17 with reduced size 250...
+17:13:17 [ERROR]   API error 500 batch 17 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:17 [WARNING]   Retrying batch 17 with reduced size 125...
+17:13:22 [ERROR]   API error 500 batch 17 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:22 [ERROR]   Batch 17 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:13:23 [ERROR]   API error 500 batch 18 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:23 [WARNING]   Retrying batch 18 with reduced size 250...
+17:13:29 [ERROR]   API error 500 batch 18 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:29 [WARNING]   Retrying batch 18 with reduced size 125...
+17:13:34 [ERROR]   API error 500 batch 18 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:34 [ERROR]   Batch 18 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:13:35 [ERROR]   API error 500 batch 19 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:35 [WARNING]   Retrying batch 19 with reduced size 250...
+17:13:41 [ERROR]   API error 500 batch 19 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:41 [WARNING]   Retrying batch 19 with reduced size 125...
+17:13:46 [ERROR]   API error 500 batch 19 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:46 [ERROR]   Batch 19 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:13:47 [ERROR]   API error 500 batch 20 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:47 [WARNING]   Retrying batch 20 with reduced size 250...
+17:13:53 [ERROR]   API error 500 batch 20 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:53 [WARNING]   Retrying batch 20 with reduced size 125...
+17:13:58 [ERROR]   API error 500 batch 20 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:58 [ERROR]   Batch 20 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:13:59 [ERROR]   API error 500 batch 21 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:13:59 [WARNING]   Retrying batch 21 with reduced size 250...
+17:14:08 [ERROR]   API error 500 batch 21 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:14:08 [WARNING]   Retrying batch 21 with reduced size 125...
+17:14:14 [ERROR]   API error 500 batch 21 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:14:14 [ERROR]   Batch 21 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:14:14 [ERROR]   API error 500 batch 22 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:14:14 [WARNING]   Retrying batch 22 with reduced size 250...
+17:14:20 [ERROR]   API error 500 batch 22 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:14:20 [WARNING]   Retrying batch 22 with reduced size 125...
+17:14:26 [ERROR]   API error 500 batch 22 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:14:26 [ERROR]   Batch 22 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:14:26 [ERROR]   API error 500 batch 23 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:14:26 [WARNING]   Retrying batch 23 with reduced size 250...
+17:14:32 [ERROR]   API error 500 batch 23 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:14:32 [WARNING]   Retrying batch 23 with reduced size 125...
+17:14:38 [ERROR]   API error 500 batch 23 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:14:38 [ERROR]   Batch 23 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:14:38 [ERROR]   API error 500 batch 24 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:14:38 [WARNING]   Retrying batch 24 with reduced size 250...
+17:14:44 [ERROR]   API error 500 batch 24 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:14:44 [WARNING]   Retrying batch 24 with reduced size 125...
+17:14:50 [ERROR]   API error 500 batch 24 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:14:50 [ERROR]   Batch 24 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:14:50 [ERROR]   API error 500 batch 25 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:14:50 [WARNING]   Retrying batch 25 with reduced size 250...
+17:14:56 [ERROR]   API error 500 batch 25 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:14:56 [WARNING]   Retrying batch 25 with reduced size 125...
+17:15:01 [ERROR]   API error 500 batch 25 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:01 [ERROR]   Batch 25 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:15:02 [ERROR]   API error 500 batch 26 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:02 [WARNING]   Retrying batch 26 with reduced size 250...
+17:15:08 [ERROR]   API error 500 batch 26 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:08 [WARNING]   Retrying batch 26 with reduced size 125...
+17:15:13 [ERROR]   API error 500 batch 26 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:13 [ERROR]   Batch 26 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:15:14 [ERROR]   API error 500 batch 27 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:14 [WARNING]   Retrying batch 27 with reduced size 250...
+17:15:20 [ERROR]   API error 500 batch 27 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:20 [WARNING]   Retrying batch 27 with reduced size 125...
+17:15:25 [ERROR]   API error 500 batch 27 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:25 [ERROR]   Batch 27 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:15:26 [ERROR]   API error 500 batch 28 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:26 [WARNING]   Retrying batch 28 with reduced size 250...
+17:15:31 [ERROR]   API error 500 batch 28 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:31 [WARNING]   Retrying batch 28 with reduced size 125...
+17:15:37 [ERROR]   API error 500 batch 28 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:37 [ERROR]   Batch 28 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:15:38 [ERROR]   API error 500 batch 29 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:38 [WARNING]   Retrying batch 29 with reduced size 250...
+17:15:43 [ERROR]   API error 500 batch 29 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:43 [WARNING]   Retrying batch 29 with reduced size 125...
+17:15:49 [ERROR]   API error 500 batch 29 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:49 [ERROR]   Batch 29 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:15:50 [ERROR]   API error 500 batch 30 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:50 [WARNING]   Retrying batch 30 with reduced size 250...
+17:15:55 [ERROR]   API error 500 batch 30 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:15:55 [WARNING]   Retrying batch 30 with reduced size 125...
+17:16:01 [ERROR]   API error 500 batch 30 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:01 [ERROR]   Batch 30 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:16:02 [ERROR]   API error 500 batch 31 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:02 [WARNING]   Retrying batch 31 with reduced size 250...
+17:16:07 [ERROR]   API error 500 batch 31 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:07 [WARNING]   Retrying batch 31 with reduced size 125...
+17:16:13 [ERROR]   API error 500 batch 31 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:13 [ERROR]   Batch 31 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:16:13 [ERROR]   API error 500 batch 32 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:13 [WARNING]   Retrying batch 32 with reduced size 250...
+17:16:19 [ERROR]   API error 500 batch 32 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:19 [WARNING]   Retrying batch 32 with reduced size 125...
+17:16:25 [ERROR]   API error 500 batch 32 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:25 [ERROR]   Batch 32 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:16:29 [ERROR]   API error 500 batch 33 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:29 [WARNING]   Retrying batch 33 with reduced size 250...
+17:16:35 [ERROR]   API error 500 batch 33 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:35 [WARNING]   Retrying batch 33 with reduced size 125...
+17:16:40 [ERROR]   API error 500 batch 33 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:40 [ERROR]   Batch 33 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:16:41 [ERROR]   API error 500 batch 34 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:41 [WARNING]   Retrying batch 34 with reduced size 250...
+17:16:47 [ERROR]   API error 500 batch 34 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:47 [WARNING]   Retrying batch 34 with reduced size 125...
+17:16:52 [ERROR]   API error 500 batch 34 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:52 [ERROR]   Batch 34 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:16:53 [ERROR]   API error 500 batch 35 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:53 [WARNING]   Retrying batch 35 with reduced size 250...
+17:16:59 [ERROR]   API error 500 batch 35 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:16:59 [WARNING]   Retrying batch 35 with reduced size 125...
+17:17:04 [ERROR]   API error 500 batch 35 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:04 [ERROR]   Batch 35 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:17:05 [ERROR]   API error 500 batch 36 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:05 [WARNING]   Retrying batch 36 with reduced size 250...
+17:17:11 [ERROR]   API error 500 batch 36 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:11 [WARNING]   Retrying batch 36 with reduced size 125...
+17:17:16 [ERROR]   API error 500 batch 36 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:16 [ERROR]   Batch 36 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:17:17 [ERROR]   API error 500 batch 37 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:17 [WARNING]   Retrying batch 37 with reduced size 250...
+17:17:23 [ERROR]   API error 500 batch 37 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:23 [WARNING]   Retrying batch 37 with reduced size 125...
+17:17:28 [ERROR]   API error 500 batch 37 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:28 [ERROR]   Batch 37 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:17:29 [ERROR]   API error 500 batch 38 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:29 [WARNING]   Retrying batch 38 with reduced size 250...
+17:17:35 [ERROR]   API error 500 batch 38 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:35 [WARNING]   Retrying batch 38 with reduced size 125...
+17:17:40 [ERROR]   API error 500 batch 38 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:40 [ERROR]   Batch 38 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:17:41 [ERROR]   API error 500 batch 39 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:41 [WARNING]   Retrying batch 39 with reduced size 250...
+17:17:47 [ERROR]   API error 500 batch 39 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:47 [WARNING]   Retrying batch 39 with reduced size 125...
+17:17:52 [ERROR]   API error 500 batch 39 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:52 [ERROR]   Batch 39 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:17:53 [ERROR]   API error 500 batch 40 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:53 [WARNING]   Retrying batch 40 with reduced size 250...
+17:17:58 [ERROR]   API error 500 batch 40 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:17:58 [WARNING]   Retrying batch 40 with reduced size 125...
+17:18:04 [ERROR]   API error 500 batch 40 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:18:04 [ERROR]   Batch 40 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:18:05 [ERROR]   API error 500 batch 41 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:18:05 [WARNING]   Retrying batch 41 with reduced size 250...
+17:18:10 [ERROR]   API error 500 batch 41 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:18:10 [WARNING]   Retrying batch 41 with reduced size 125...
+17:18:16 [ERROR]   API error 500 batch 41 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:18:16 [ERROR]   Batch 41 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:18:17 [ERROR]   API error 500 batch 42 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:18:17 [WARNING]   Retrying batch 42 with reduced size 12...
+17:18:22 [ERROR]   API error 500 batch 42 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:18:22 [WARNING]   Retrying batch 42 with reduced size 6...
+17:18:28 [ERROR]   API error 500 batch 42 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:18:28 [ERROR]   Batch 42 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:18:28 [ERROR] Debtors ERROR: 42 batch(es) failed: Batch 1: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/debtors/bulk/
+17:18:28 [INFO] Firm Info: fetched 1 rows
+17:18:31 [INFO]   Truncated 1 records for client_id='CLIENT001' from https://vsaverapi.imcbs.com/api/misel/truncate/
+17:18:32 [INFO] Firm Info: created=1 updated=0 (4.2s)
+17:18:33 [INFO] Invoices: fetched 17484 rows
+17:18:33 [INFO]   Truncated 0 records for client_id='CLIENT001' from https://vsaverapi.imcbs.com/api/invoices/truncate/
+17:18:34 [ERROR]   API error 500 batch 1 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:18:34 [WARNING]   Retrying batch 1 with reduced size 250...
+17:18:40 [ERROR]   API error 500 batch 1 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:18:40 [WARNING]   Retrying batch 1 with reduced size 125...
+17:18:45 [ERROR]   API error 500 batch 1 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:18:45 [ERROR]   Batch 1 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:18:49 [ERROR]   API error 500 batch 2 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:18:49 [WARNING]   Retrying batch 2 with reduced size 250...
+17:18:55 [ERROR]   API error 500 batch 2 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:18:55 [WARNING]   Retrying batch 2 with reduced size 125...
+17:19:01 [ERROR]   API error 500 batch 2 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:19:01 [ERROR]   Batch 2 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:19:01 [ERROR]   API error 500 batch 3 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:19:01 [WARNING]   Retrying batch 3 with reduced size 250...
+17:19:07 [ERROR]   API error 500 batch 3 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:19:07 [WARNING]   Retrying batch 3 with reduced size 125...
+17:19:13 [ERROR]   API error 500 batch 3 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:19:13 [ERROR]   Batch 3 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:19:14 [ERROR]   API error 500 batch 4 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:19:14 [WARNING]   Retrying batch 4 with reduced size 250...
+17:19:20 [ERROR]   API error 500 batch 4 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:19:20 [WARNING]   Retrying batch 4 with reduced size 125...
+17:19:25 [ERROR]   API error 500 batch 4 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:19:25 [ERROR]   Batch 4 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:19:26 [ERROR]   API error 500 batch 5 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:19:26 [WARNING]   Retrying batch 5 with reduced size 250...
+17:19:32 [ERROR]   API error 500 batch 5 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:19:32 [WARNING]   Retrying batch 5 with reduced size 125...
+17:19:38 [ERROR]   API error 500 batch 5 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:19:38 [ERROR]   Batch 5 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:19:38 [ERROR]   API error 500 batch 6 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:19:38 [WARNING]   Retrying batch 6 with reduced size 250...
+17:19:51 [ERROR]   API error 500 batch 6 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:19:51 [WARNING]   Retrying batch 6 with reduced size 125...
+17:20:00 [ERROR]   API error 500 batch 6 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:00 [ERROR]   Batch 6 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:20:01 [ERROR]   API error 500 batch 7 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:01 [WARNING]   Retrying batch 7 with reduced size 250...
+17:20:06 [ERROR]   API error 500 batch 7 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:06 [WARNING]   Retrying batch 7 with reduced size 125...
+17:20:12 [ERROR]   API error 500 batch 7 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:12 [ERROR]   Batch 7 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:20:13 [ERROR]   API error 500 batch 8 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:13 [WARNING]   Retrying batch 8 with reduced size 250...
+17:20:19 [ERROR]   API error 500 batch 8 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:19 [WARNING]   Retrying batch 8 with reduced size 125...
+17:20:25 [ERROR]   API error 500 batch 8 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:25 [ERROR]   Batch 8 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:20:25 [ERROR]   API error 500 batch 9 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:25 [WARNING]   Retrying batch 9 with reduced size 250...
+17:20:31 [ERROR]   API error 500 batch 9 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:31 [WARNING]   Retrying batch 9 with reduced size 125...
+17:20:37 [ERROR]   API error 500 batch 9 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:37 [ERROR]   Batch 9 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:20:37 [ERROR]   API error 500 batch 10 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:37 [WARNING]   Retrying batch 10 with reduced size 250...
+17:20:43 [ERROR]   API error 500 batch 10 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:43 [WARNING]   Retrying batch 10 with reduced size 125...
+17:20:49 [ERROR]   API error 500 batch 10 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:49 [ERROR]   Batch 10 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:20:49 [ERROR]   API error 500 batch 11 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:49 [WARNING]   Retrying batch 11 with reduced size 250...
+17:20:55 [ERROR]   API error 500 batch 11 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:20:55 [WARNING]   Retrying batch 11 with reduced size 125...
+17:21:00 [ERROR]   API error 500 batch 11 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:00 [ERROR]   Batch 11 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:21:01 [ERROR]   API error 500 batch 12 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:01 [WARNING]   Retrying batch 12 with reduced size 250...
+17:21:07 [ERROR]   API error 500 batch 12 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:07 [WARNING]   Retrying batch 12 with reduced size 125...
+17:21:13 [ERROR]   API error 500 batch 12 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:13 [ERROR]   Batch 12 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:21:14 [ERROR]   API error 500 batch 13 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:14 [WARNING]   Retrying batch 13 with reduced size 250...
+17:21:20 [ERROR]   API error 500 batch 13 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:20 [WARNING]   Retrying batch 13 with reduced size 125...
+17:21:25 [ERROR]   API error 500 batch 13 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:25 [ERROR]   Batch 13 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:21:26 [ERROR]   API error 500 batch 14 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:26 [WARNING]   Retrying batch 14 with reduced size 250...
+17:21:32 [ERROR]   API error 500 batch 14 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:32 [WARNING]   Retrying batch 14 with reduced size 125...
+17:21:38 [ERROR]   API error 500 batch 14 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:38 [ERROR]   Batch 14 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:21:39 [ERROR]   API error 500 batch 15 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:39 [WARNING]   Retrying batch 15 with reduced size 250...
+17:21:44 [ERROR]   API error 500 batch 15 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:44 [WARNING]   Retrying batch 15 with reduced size 125...
+17:21:50 [ERROR]   API error 500 batch 15 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:50 [ERROR]   Batch 15 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:21:51 [ERROR]   API error 500 batch 16 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:51 [WARNING]   Retrying batch 16 with reduced size 250...
+17:21:58 [ERROR]   API error 500 batch 16 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:21:58 [WARNING]   Retrying batch 16 with reduced size 125...
+17:22:07 [ERROR]   API error 500 batch 16 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:22:07 [ERROR]   Batch 16 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:22:07 [ERROR]   API error 500 batch 17 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:22:07 [WARNING]   Retrying batch 17 with reduced size 250...
+17:22:13 [ERROR]   API error 500 batch 17 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:22:13 [WARNING]   Retrying batch 17 with reduced size 125...
+17:22:19 [ERROR]   API error 500 batch 17 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:22:19 [ERROR]   Batch 17 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:22:20 [ERROR]   API error 500 batch 18 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:22:20 [WARNING]   Retrying batch 18 with reduced size 250...
+17:22:26 [ERROR]   API error 500 batch 18 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:22:26 [WARNING]   Retrying batch 18 with reduced size 125...
+17:22:31 [ERROR]   API error 500 batch 18 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:22:31 [ERROR]   Batch 18 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:22:32 [ERROR]   API error 500 batch 19 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:22:32 [WARNING]   Retrying batch 19 with reduced size 250...
+17:22:38 [ERROR]   API error 500 batch 19 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:22:38 [WARNING]   Retrying batch 19 with reduced size 125...
+17:22:44 [ERROR]   API error 500 batch 19 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:22:44 [ERROR]   Batch 19 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:22:44 [ERROR]   API error 500 batch 20 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:22:44 [WARNING]   Retrying batch 20 with reduced size 250...
+17:22:50 [ERROR]   API error 500 batch 20 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:22:50 [WARNING]   Retrying batch 20 with reduced size 125...
+17:22:56 [ERROR]   API error 500 batch 20 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:22:56 [ERROR]   Batch 20 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:22:56 [ERROR]   API error 500 batch 21 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:22:56 [WARNING]   Retrying batch 21 with reduced size 250...
+17:23:02 [ERROR]   API error 500 batch 21 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:02 [WARNING]   Retrying batch 21 with reduced size 125...
+17:23:07 [ERROR]   API error 500 batch 21 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:07 [ERROR]   Batch 21 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:23:08 [ERROR]   API error 500 batch 22 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:08 [WARNING]   Retrying batch 22 with reduced size 250...
+17:23:14 [ERROR]   API error 500 batch 22 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:14 [WARNING]   Retrying batch 22 with reduced size 125...
+17:23:20 [ERROR]   API error 500 batch 22 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:20 [ERROR]   Batch 22 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:23:21 [ERROR]   API error 500 batch 23 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:21 [WARNING]   Retrying batch 23 with reduced size 250...
+17:23:26 [ERROR]   API error 500 batch 23 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:26 [WARNING]   Retrying batch 23 with reduced size 125...
+17:23:32 [ERROR]   API error 500 batch 23 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:32 [ERROR]   Batch 23 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:23:33 [ERROR]   API error 500 batch 24 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:33 [WARNING]   Retrying batch 24 with reduced size 250...
+17:23:38 [ERROR]   API error 500 batch 24 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:38 [WARNING]   Retrying batch 24 with reduced size 125...
+17:23:44 [ERROR]   API error 500 batch 24 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:44 [ERROR]   Batch 24 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:23:44 [ERROR]   API error 500 batch 25 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:44 [WARNING]   Retrying batch 25 with reduced size 250...
+17:23:50 [ERROR]   API error 500 batch 25 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:50 [WARNING]   Retrying batch 25 with reduced size 125...
+17:23:56 [ERROR]   API error 500 batch 25 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:56 [ERROR]   Batch 25 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:23:57 [ERROR]   API error 500 batch 26 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:23:57 [WARNING]   Retrying batch 26 with reduced size 250...
+17:24:02 [ERROR]   API error 500 batch 26 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:02 [WARNING]   Retrying batch 26 with reduced size 125...
+17:24:08 [ERROR]   API error 500 batch 26 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:08 [ERROR]   Batch 26 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:24:09 [ERROR]   API error 500 batch 27 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:09 [WARNING]   Retrying batch 27 with reduced size 250...
+17:24:14 [ERROR]   API error 500 batch 27 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:14 [WARNING]   Retrying batch 27 with reduced size 125...
+17:24:20 [ERROR]   API error 500 batch 27 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:20 [ERROR]   Batch 27 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:24:21 [ERROR]   API error 500 batch 28 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:21 [WARNING]   Retrying batch 28 with reduced size 250...
+17:24:26 [ERROR]   API error 500 batch 28 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:26 [WARNING]   Retrying batch 28 with reduced size 125...
+17:24:32 [ERROR]   API error 500 batch 28 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:32 [ERROR]   Batch 28 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:24:33 [ERROR]   API error 500 batch 29 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:33 [WARNING]   Retrying batch 29 with reduced size 250...
+17:24:39 [ERROR]   API error 500 batch 29 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:39 [WARNING]   Retrying batch 29 with reduced size 125...
+17:24:44 [ERROR]   API error 500 batch 29 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:44 [ERROR]   Batch 29 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:24:45 [ERROR]   API error 500 batch 30 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:45 [WARNING]   Retrying batch 30 with reduced size 250...
+17:24:51 [ERROR]   API error 500 batch 30 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:51 [WARNING]   Retrying batch 30 with reduced size 125...
+17:24:56 [ERROR]   API error 500 batch 30 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:56 [ERROR]   Batch 30 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:24:57 [ERROR]   API error 500 batch 31 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:24:57 [WARNING]   Retrying batch 31 with reduced size 250...
+17:25:03 [ERROR]   API error 500 batch 31 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:25:03 [WARNING]   Retrying batch 31 with reduced size 125...
+17:25:08 [ERROR]   API error 500 batch 31 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:25:08 [ERROR]   Batch 31 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:25:09 [ERROR]   API error 500 batch 32 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:25:09 [WARNING]   Retrying batch 32 with reduced size 250...
+17:25:15 [ERROR]   API error 500 batch 32 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:25:15 [WARNING]   Retrying batch 32 with reduced size 125...
+17:25:21 [ERROR]   API error 500 batch 32 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:25:21 [ERROR]   Batch 32 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:25:21 [ERROR]   API error 500 batch 33 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:25:21 [WARNING]   Retrying batch 33 with reduced size 250...
+17:25:27 [ERROR]   API error 500 batch 33 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:25:27 [WARNING]   Retrying batch 33 with reduced size 125...
+17:25:33 [ERROR]   API error 500 batch 33 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:25:33 [ERROR]   Batch 33 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:25:33 [ERROR]   API error 500 batch 34 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:25:33 [WARNING]   Retrying batch 34 with reduced size 250...
+17:25:39 [ERROR]   API error 500 batch 34 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:25:39 [WARNING]   Retrying batch 34 with reduced size 125...
+17:25:45 [ERROR]   API error 500 batch 34 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:25:45 [ERROR]   Batch 34 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:25:46 [ERROR]   API error 500 batch 35 attempt 1: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:25:46 [WARNING]   Retrying batch 35 with reduced size 242...
+17:25:51 [ERROR]   API error 500 batch 35 attempt 2: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:25:51 [WARNING]   Retrying batch 35 with reduced size 121...
+17:25:57 [ERROR]   API error 500 batch 35 attempt 3: 
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Server Error (500)</title>
+</head>
+<body>
+  <h1>Server Error (500)</h1><p></p>
+</body>
+</html>
+
+17:25:57 [ERROR]   Batch 35 failed: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:25:57 [ERROR] Invoices ERROR: 35 batch(es) failed: Batch 1: 500 Server Error: Internal Server Error for url: https://vsaverapi.imcbs.com/api/invoices/bulk/
+17:25:57 [INFO] Sync finished in 964.2s. OK=False
+17:25:57 [INFO] ==================================================
+17:39:49 [INFO] ==================================================
+17:39:49 [INFO] Sync started — 2026-03-03 17:39:49
+17:39:49 [INFO] Client ID: CLIENT001
+17:39:50 [INFO] DB connected.
+17:39:50 [INFO] Connected to DB and API.
+17:39:50 [INFO] Debtors: fetched 20524 rows
+17:39:51 [INFO]   Truncated 0 records for client_id='CLIENT001' from acc_master_sync
+17:41:10 [INFO] V-Saver exited.
+17:41:12 [ERROR]   Batch 37 failed: main thread is not in main loop
+17:41:12 [ERROR]   Batch 38 failed: main thread is not in main loop
+17:41:13 [ERROR]   Batch 39 failed: main thread is not in main loop
+17:41:15 [ERROR]   Batch 40 failed: main thread is not in main loop
+17:41:16 [ERROR]   Batch 41 failed: main thread is not in main loop
+17:41:17 [ERROR]   Batch 42 failed: main thread is not in main loop
+17:41:18 [INFO] V-Saver starting...
+17:41:18 [INFO] Client ID: CLIENT001
+17:41:23 [INFO] ==================================================
+17:41:23 [INFO] Sync started — 2026-03-03 17:41:23
+17:41:23 [INFO] Client ID: CLIENT001
+17:41:27 [INFO] DB connected.
+17:41:27 [INFO] Connected to DB and API.
+17:41:27 [INFO] Debtors: fetched 20524 rows
+17:41:28 [INFO]   Truncated 18500 records for client_id='CLIENT001' from acc_master_sync
+17:42:56 [INFO] Debtors: created=20524 updated=0 (89.0s)
+17:42:56 [INFO] Firm Info: fetched 1 rows
+17:42:57 [INFO]   Truncated 1 records for client_id='CLIENT001' from misel_sync
+17:42:57 [INFO] Firm Info: created=1 updated=0 (1.5s)
+17:42:58 [INFO] Invoices: fetched 17484 rows
+17:42:58 [INFO]   Truncated 0 records for client_id='CLIENT001' from acc_invmast_sync
+17:44:08 [INFO] Invoices: created=17484 updated=0 (70.1s)
+17:44:08 [INFO] Sync finished in 165.0s. OK=True
+17:44:08 [INFO] ==================================================
+09:53:40 [INFO] V-Saver starting...
+09:53:41 [INFO] Client ID: CLIENT003
+09:53:49 [INFO] V-Saver starting...
+09:53:49 [INFO] Client ID: CLIENT003
+09:53:51 [INFO] ==================================================
+09:53:51 [INFO] Sync started — 2026-03-04 09:53:51
+09:53:51 [INFO] Client ID: CLIENT003
+09:53:53 [INFO] DB connected.
+09:53:53 [INFO] Connected to DB and API.
+09:53:54 [INFO] Debtors: fetched 20524 rows
+09:53:55 [INFO]   Truncated 0 records for client_id='CLIENT003' from acc_master_sync
+09:55:42 [INFO] Debtors: created=20524 updated=0 (108.7s)
+09:55:42 [INFO] Firm Info: fetched 1 rows
+09:55:46 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+09:55:47 [INFO] Firm Info: created=1 updated=0 (5.3s)
+09:55:48 [INFO] Invoices: fetched 16768 rows
+09:55:49 [INFO]   Truncated 0 records for client_id='CLIENT003' from acc_invmast_sync
+09:57:11 [INFO] Invoices: created=16768 updated=0 (83.1s)
+09:57:11 [INFO] Sync finished in 199.6s. OK=True
+09:57:11 [INFO] ==================================================
+09:59:32 [INFO] ==================================================
+09:59:32 [INFO] Sync started — 2026-03-04 09:59:32
+09:59:32 [INFO] Client ID: CLIENT003
+09:59:36 [INFO] DB connected.
+09:59:36 [INFO] Connected to DB and API.
+09:59:36 [INFO] Sync finished in 4.2s. OK=True
+09:59:36 [INFO] ==================================================
+09:59:36 [INFO] ==================================================
+09:59:36 [INFO] Sync started — 2026-03-04 09:59:36
+09:59:36 [INFO] Client ID: CLIENT003
+09:59:38 [INFO] DB connected.
+09:59:38 [INFO] Connected to DB and API.
+09:59:38 [INFO] Sync finished in 1.3s. OK=True
+09:59:38 [INFO] ==================================================
+10:23:42 [INFO] ==================================================
+10:23:42 [INFO] Sync started — 2026-03-04 10:23:42
+10:23:42 [INFO] Client ID: CLIENT003
+10:23:44 [INFO] DB connected.
+10:23:44 [INFO] Connected to DB and API.
+10:23:45 [INFO] Debtors: fetched 20524 rows
+10:23:47 [INFO]   Truncated 20524 records for client_id='CLIENT003' from acc_master_sync
+10:23:50 [INFO] ==================================================
+10:23:50 [INFO] Sync started — 2026-03-04 10:23:50
+10:23:50 [INFO] Client ID: CLIENT003
+10:23:52 [INFO] DB connected.
+10:23:52 [INFO] Connected to DB and API.
+10:23:52 [INFO] Debtors: fetched 20524 rows
+10:23:54 [INFO]   Truncated 1000 records for client_id='CLIENT003' from acc_master_sync
+10:26:00 [INFO] Debtors: created=20524 updated=0 (136.3s)
+10:26:00 [INFO] Firm Info: fetched 1 rows
+10:26:02 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+10:26:04 [INFO] Firm Info: created=1 updated=0 (3.1s)
+10:26:05 [INFO] Invoices: fetched 16768 rows
+10:26:10 [INFO]   Truncated 16768 records for client_id='CLIENT003' from acc_invmast_sync
+10:26:10 [INFO] Debtors: created=1000 updated=19524 (138.4s)
+10:26:10 [INFO] Firm Info: fetched 1 rows
+10:26:12 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+10:26:14 [INFO] Firm Info: created=1 updated=0 (3.9s)
+10:26:15 [INFO] Invoices: fetched 16768 rows
+10:26:17 [INFO]   Truncated 1000 records for client_id='CLIENT003' from acc_invmast_sync
+10:28:04 [INFO] Invoices: created=16768 updated=0 (120.6s)
+10:28:04 [INFO] Sync finished in 262.5s. OK=True
+10:28:04 [INFO] ==================================================
+10:28:09 [INFO] Invoices: created=1000 updated=15768 (115.0s)
+10:28:09 [INFO] Sync finished in 259.2s. OK=True
+10:28:09 [INFO] ==================================================
+10:53:42 [INFO] ==================================================
+10:53:42 [INFO] Sync started — 2026-03-04 10:53:42
+10:53:42 [INFO] Client ID: CLIENT003
+10:53:46 [INFO] DB connected.
+10:53:46 [INFO] Connected to DB and API.
+10:53:47 [INFO] Debtors: fetched 20524 rows
+10:53:48 [INFO]   Truncated 20524 records for client_id='CLIENT003' from acc_master_sync
+10:53:50 [INFO] ==================================================
+10:53:50 [INFO] Sync started — 2026-03-04 10:53:50
+10:53:50 [INFO] Client ID: CLIENT003
+10:53:52 [INFO] DB connected.
+10:53:52 [INFO] Connected to DB and API.
+10:53:53 [INFO] Debtors: fetched 20524 rows
+10:53:55 [INFO]   Truncated 1000 records for client_id='CLIENT003' from acc_master_sync
+10:56:21 [INFO] Debtors: created=20524 updated=0 (155.2s)
+10:56:21 [INFO] Firm Info: fetched 1 rows
+10:56:23 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+10:56:24 [INFO] Debtors: created=1000 updated=19524 (151.7s)
+10:56:24 [INFO] Firm Info: fetched 1 rows
+10:56:24 [INFO] Firm Info: created=1 updated=0 (3.6s)
+10:56:26 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+10:56:26 [INFO] Invoices: fetched 16768 rows
+10:56:31 [INFO]   Truncated 16768 records for client_id='CLIENT003' from acc_invmast_sync
+10:56:31 [INFO] Firm Info: created=1 updated=0 (7.2s)
+10:56:32 [INFO] Invoices: fetched 16768 rows
+10:56:34 [INFO]   Truncated 500 records for client_id='CLIENT003' from acc_invmast_sync
+10:58:15 [INFO] Invoices: created=16768 updated=0 (110.6s)
+10:58:15 [INFO] Sync finished in 273.5s. OK=True
+10:58:15 [INFO] ==================================================
+10:58:22 [INFO] Invoices: created=500 updated=16268 (110.6s)
+10:58:22 [INFO] Sync finished in 271.8s. OK=True
+10:58:22 [INFO] ==================================================
+10:59:57 [INFO] V-Saver exited.
+11:00:01 [INFO] V-Saver exited.
+11:18:06 [INFO] V-Saver starting...
+11:18:06 [WARNING] No 'client_id' set in config.json. Add: "client_id": "YOUR_CLIENT_ID"
+11:18:19 [INFO] V-Saver starting...
+11:18:19 [WARNING] No 'client_id' set in config.json. Add: "client_id": "YOUR_CLIENT_ID"
+11:29:52 [INFO] V-Saver exited.
+11:29:56 [INFO] V-Saver exited.
+11:30:27 [INFO] V-Saver starting...
+11:30:27 [WARNING] No 'client_id' set in config.json. Add: "client_id": "YOUR_CLIENT_ID"
+11:30:35 [INFO] V-Saver starting...
+11:30:35 [WARNING] No 'client_id' set in config.json. Add: "client_id": "YOUR_CLIENT_ID"
+11:35:45 [INFO] V-Saver exited.
+11:35:48 [INFO] V-Saver exited.
+12:07:16 [INFO] V-Saver starting...
+12:07:16 [INFO] Client ID: CLIENT003
+12:07:23 [INFO] V-Saver starting...
+12:07:23 [INFO] Client ID: CLIENT003
+12:07:45 [INFO] V-Saver exited.
+12:07:47 [INFO] V-Saver exited.
+12:08:20 [INFO] V-Saver starting...
+12:08:20 [INFO] Client ID: CLIENT003
+12:10:20 [INFO] V-Saver exited.
+12:12:26 [INFO] V-Saver starting...
+12:12:26 [WARNING] No 'client_id' set in config.json. Add: "client_id": "YOUR_CLIENT_ID"
+12:13:30 [INFO] V-Saver exited.
+12:13:38 [INFO] V-Saver starting...
+12:13:38 [INFO] Client ID: CLIENT003
+12:13:44 [INFO] ==================================================
+12:13:44 [INFO] Sync started — 2026-03-04 12:13:44
+12:13:44 [INFO] Client ID: CLIENT003
+12:13:46 [INFO] DB connected.
+12:13:46 [INFO] Connected to DB and API.
+12:13:46 [INFO] Debtors: fetched 20524 rows
+12:13:47 [INFO]   Truncated 20524 records for client_id='CLIENT003' from acc_master_sync
+12:15:04 [INFO] Debtors: created=20524 updated=0 (78.2s)
+12:15:04 [INFO] Firm Info: fetched 1 rows
+12:15:05 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+12:15:05 [INFO] Firm Info: created=1 updated=0 (1.2s)
+12:15:06 [INFO] Invoices: fetched 16768 rows
+12:15:09 [INFO]   Truncated 16768 records for client_id='CLIENT003' from acc_invmast_sync
+12:16:13 [INFO] Invoices: created=16768 updated=0 (67.6s)
+12:16:13 [INFO] Sync finished in 148.9s. OK=True
+12:16:13 [INFO] ==================================================
