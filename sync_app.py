@@ -140,6 +140,104 @@ def build_headers():
     }
 
 
+# ════════════════════════════════════════════════════════
+#  LICENSE VALIDATION
+# ════════════════════════════════════════════════════════
+
+LICENSE_PLATFORM_URL = "https://activate.imcbs.com/corporate-clientid/list/"
+
+# Populated after successful license check — used in the UI header
+_license_info = {
+    "shop_name"     : "",
+    "corporate_name": "",
+}
+
+
+def validate_license(client_id: str) -> tuple[bool, str, dict]:
+    """
+    Fetch the IMC license platform JSON and check if client_id is listed.
+    API returns: {"success": true, "count": N, "data": [
+        {"corporate_id": "...", "corporate_name": "...", "shops": [
+            {"shop_name": "...", "client_id": "...", "projects": [...]}
+        ]}
+    ]}
+    Returns (is_valid, message, info_dict).
+    info_dict keys: shop_name, corporate_name
+    """
+    try:
+        r = requests.get(LICENSE_PLATFORM_URL, timeout=15)
+        r.raise_for_status()
+        data = r.json()
+
+        if not data.get("success"):
+            return False, "License check FAILED: Platform returned an error response.", {}
+
+        for corporate in data.get("data", []):
+            corporate_name = corporate.get("corporate_name", "")
+            for shop in corporate.get("shops", []):
+                if shop.get("client_id", "").upper() == client_id.upper():
+                    info = {
+                        "shop_name"     : shop.get("shop_name", ""),
+                        "corporate_name": corporate_name,
+                    }
+                    msg = (f"License validated: client_id '{client_id}' is active. "
+                           f"Shop='{info['shop_name']}' Corporate='{info['corporate_name']}' ")
+                    return True, msg, info
+
+        return False, (
+            f"License INVALID: client_id '{client_id}' was not found "
+            f"in the IMC license platform.\n"
+            f"Please contact IMC to activate your license."
+        ), {}
+
+    except requests.exceptions.ConnectionError:
+        return False, (
+            "License check FAILED: Cannot reach the IMC license platform.\n"
+            "Please check your internet connection and try again."
+        ), {}
+    except requests.exceptions.Timeout:
+        return False, (
+            "License check FAILED: The IMC license platform did not respond in time.\n"
+            "Please check your internet connection and try again."
+        ), {}
+    except Exception as e:
+        return False, f"License check FAILED: Unexpected error — {e}", {}
+
+
+def check_license_or_abort():
+    """
+    Called at startup. Validates client_id against the IMC license platform JSON API.
+    On success, populates _license_info with shop/corporate names for the UI.
+    On failure, shows an error dialog and exits.
+    """
+    global _license_info
+
+    try:
+        client_id = get_client_id()
+    except ValueError as e:
+        import tkinter.messagebox as mb
+        _tmp = tk.Tk(); _tmp.withdraw()
+        mb.showerror("V-Saver — Configuration Error", str(e))
+        _tmp.destroy()
+        sys.exit(1)
+
+    log(f"Checking license for client_id: {client_id} ...")
+    valid, msg, info = validate_license(client_id)
+    log(msg, "info" if valid else "error")
+
+    if not valid:
+        import tkinter.messagebox as mb
+        _tmp = tk.Tk(); _tmp.withdraw()
+        mb.showerror("V-Saver — License Error", msg)
+        _tmp.destroy()
+        sys.exit(1)
+
+    # Store names for the UI header
+    _license_info["shop_name"]      = info.get("shop_name",      "")
+    _license_info["corporate_name"] = info.get("corporate_name", "")
+
+
+
 # ══════════════════════════════════════════════════════════
 #  DATABASE & API
 # ══════════════════════════════════════════════════════════
@@ -157,14 +255,18 @@ def get_connection():
 
 def check_health():
     base = _cfg["api"]["base_url"]
-    for url in [f"{base}/vsaver/status/", f"{base}/",
-                base.rstrip("/api").rstrip("/") + "/"]:
-        try:
-            r = requests.get(url, timeout=8)
-            if r.status_code < 500:
-                return True
-        except Exception:
-            continue
+    root = base[:-4] if base.endswith("/api") else base
+    root = root.rstrip("/")
+    urls = [f"{base}/vsaver/status/", f"{base}/", f"{root}/"]
+    for attempt in range(2):
+        for url in urls:
+            try:
+                r = requests.get(url, timeout=15)
+                if r.status_code < 500:
+                    return True
+            except Exception:
+                continue
+        time.sleep(3)
     return False
 
 
@@ -442,9 +544,22 @@ class VSaverApp(tk.Tk):
             cid = get_client_id()
         except Exception:
             cid = "NOT SET — check config.json"
+
+        # ── Shop / Corporate names — updated dynamically after license check ────
+        self._corporate_var = tk.StringVar(value="")
+        self._shop_var      = tk.StringVar(value="")
+        self._corporate_lbl = tk.Label(right, textvariable=self._corporate_var,
+                                       bg=self.BG, fg=self.DARK,
+                                       font=("Segoe UI Black", 11))
+        self._corporate_lbl.pack(anchor="e")
+        self._shop_lbl = tk.Label(right, textvariable=self._shop_var,
+                                  bg=self.BG, fg=self.GREY,
+                                  font=("Segoe UI", 9))
+        self._shop_lbl.pack(anchor="e")
+
         tk.Label(right, text=f"Client ID: {cid}",
                  bg=self.BG, fg=self.ACCENT,
-                 font=("Segoe UI Semibold", 9)).pack(anchor="e")
+                 font=("Segoe UI Semibold", 9)).pack(anchor="e", pady=(4, 0))
         self._next_var = tk.StringVar(value="")
         tk.Label(right, textvariable=self._next_var,
                  bg=self.BG, fg=self.BLUE,
@@ -616,14 +731,37 @@ class VSaverApp(tk.Tk):
             self._done(ok=False)
             return
 
+        # ── License validation ──────────────────────────────────────
+        self._set_status("Validating license...", self.BLUE)
+        log("Checking license against IMC platform...")
+        valid, lic_msg, lic_info = validate_license(client_id)
+        if not valid:
+            log(lic_msg, "error")
+            self._set_status(f"Status: License Error", self.RED)
+            import tkinter.messagebox as _mb
+            self.after(0, lambda m=lic_msg: _mb.showerror("V-Saver — License Error", m))
+            self._done(ok=False)
+            return
+        log(lic_msg)
+        # Store and push names to the UI header labels
+        global _license_info
+        _license_info["shop_name"]      = lic_info.get("shop_name",      "")
+        _license_info["corporate_name"] = lic_info.get("corporate_name", "")
+        corp = _license_info["corporate_name"]
+        shop = _license_info["shop_name"]
+        def _update_header(corp=corp, shop=shop):
+            self._corporate_var.set(corp)
+            # Only show shop name if it differs from corporate name
+            self._shop_var.set(shop if shop and shop != corp else "")
+        self.after(0, _update_header)
+
         headers       = build_headers()
         auto_truncate = _cfg.get("sync", {}).get("auto_truncate", False)
 
         self._set_status("Checking API connection...", self.BLUE)
         if not check_health():
-            self._set_status("Status: Failed — API not reachable", self.RED)
-            self._done(ok=False)
-            return
+            log("Health check failed — attempting sync anyway...", "warning")
+            self._set_status("API unreachable — trying sync anyway...", self.ORANGE)
 
         self._set_status("Connecting to database...", self.BLUE)
         try:
@@ -897,11 +1035,6 @@ def main():
     setup_logging()
 
     log("V-Saver starting...")
-    try:
-        cid = get_client_id()
-        log(f"Client ID: {cid}")
-    except ValueError as e:
-        log(str(e), "warning")
 
     start_tray()
 

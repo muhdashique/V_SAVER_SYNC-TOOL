@@ -286,10 +286,12 @@ def post_in_batches(url, records, headers, batch_size, timeout, logger, max_retr
 
 
 def check_health(base_url, timeout, logger):
+    root = base_url[:-4] if base_url.endswith("/api") else base_url
+    root = root.rstrip("/")
     urls_to_try = [
         f"{base_url}/vsaver/status/",
         f"{base_url}/",
-        base_url.rstrip("/api").rstrip("/") + "/",
+        f"{root}/",
     ]
     for url in urls_to_try:
         try:

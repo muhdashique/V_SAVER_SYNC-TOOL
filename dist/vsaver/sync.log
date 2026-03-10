@@ -6428,3 +6428,741 @@
 12:16:13 [INFO] Invoices: created=16768 updated=0 (67.6s)
 12:16:13 [INFO] Sync finished in 148.9s. OK=True
 12:16:13 [INFO] ==================================================
+12:43:38 [INFO] ==================================================
+12:43:38 [INFO] Sync started — 2026-03-04 12:43:38
+12:43:38 [INFO] Client ID: CLIENT003
+12:43:40 [INFO] DB connected.
+12:43:40 [INFO] Connected to DB and API.
+12:43:40 [INFO] Debtors: fetched 3138 rows
+12:43:41 [INFO]   Truncated 20524 records for client_id='CLIENT003' from acc_master_sync
+12:43:54 [INFO] Debtors: created=3138 updated=0 (14.6s)
+12:43:54 [INFO] Firm Info: fetched 1 rows
+12:43:55 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+12:43:56 [INFO] Firm Info: created=1 updated=0 (1.8s)
+12:43:56 [INFO] Invoices: fetched 3 rows
+12:43:57 [INFO]   Truncated 16768 records for client_id='CLIENT003' from acc_invmast_sync
+12:43:58 [INFO] Invoices: created=3 updated=0 (1.5s)
+12:43:58 [INFO] Sync finished in 19.3s. OK=True
+12:43:58 [INFO] ==================================================
+13:13:38 [INFO] ==================================================
+13:13:38 [INFO] Sync started — 2026-03-04 13:13:38
+13:13:38 [INFO] Client ID: CLIENT003
+13:13:43 [INFO] DB connected.
+13:13:43 [INFO] Connected to DB and API.
+13:13:43 [INFO] Debtors: fetched 3138 rows
+13:13:43 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+13:13:53 [INFO] Debtors: created=3138 updated=0 (11.0s)
+13:13:53 [INFO] Firm Info: fetched 1 rows
+13:13:54 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+13:13:55 [INFO] Firm Info: created=1 updated=0 (1.2s)
+13:13:55 [INFO] Invoices: fetched 3 rows
+13:13:55 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+13:13:56 [INFO] Invoices: created=3 updated=0 (1.3s)
+13:13:56 [INFO] Sync finished in 17.6s. OK=True
+13:13:56 [INFO] ==================================================
+13:44:01 [INFO] ==================================================
+13:44:01 [INFO] Sync started — 2026-03-04 13:44:01
+13:44:01 [INFO] Client ID: CLIENT003
+13:44:09 [INFO] DB connected.
+13:44:09 [INFO] Connected to DB and API.
+13:44:10 [INFO] Debtors: fetched 3138 rows
+13:44:11 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+13:44:26 [INFO] Debtors: created=3138 updated=0 (17.9s)
+13:44:26 [INFO] Firm Info: fetched 1 rows
+13:44:27 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+13:44:28 [INFO] Firm Info: created=1 updated=0 (1.3s)
+13:44:28 [INFO] Invoices: fetched 3 rows
+13:44:28 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+13:44:29 [INFO] Invoices: created=3 updated=0 (1.3s)
+13:44:29 [INFO] Sync finished in 27.7s. OK=True
+13:44:29 [INFO] ==================================================
+14:14:01 [INFO] ==================================================
+14:14:01 [INFO] Sync started — 2026-03-04 14:14:01
+14:14:01 [INFO] Client ID: CLIENT003
+14:14:02 [INFO] DB connected.
+14:14:02 [INFO] Connected to DB and API.
+14:14:02 [INFO] Debtors: fetched 3138 rows
+14:14:03 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+14:14:20 [INFO] Debtors: created=3138 updated=0 (18.0s)
+14:14:20 [INFO] Firm Info: fetched 1 rows
+14:14:21 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+14:14:21 [INFO] Firm Info: created=1 updated=0 (1.1s)
+14:14:21 [INFO] Invoices: fetched 3 rows
+14:14:22 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+14:14:23 [INFO] Invoices: created=3 updated=0 (1.2s)
+14:14:23 [INFO] Sync finished in 21.2s. OK=True
+14:14:23 [INFO] ==================================================
+14:44:01 [INFO] ==================================================
+14:44:01 [INFO] Sync started — 2026-03-04 14:44:01
+14:44:01 [INFO] Client ID: CLIENT003
+14:44:05 [INFO] DB connected.
+14:44:05 [INFO] Connected to DB and API.
+14:44:05 [INFO] Debtors: fetched 3138 rows
+14:44:06 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+14:44:18 [INFO] Debtors: created=3138 updated=0 (13.0s)
+14:44:18 [INFO] Firm Info: fetched 1 rows
+14:44:23 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+14:44:23 [INFO] Firm Info: created=1 updated=0 (5.6s)
+14:44:23 [INFO] Invoices: fetched 3 rows
+14:44:25 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+14:44:25 [INFO] Invoices: created=3 updated=0 (2.0s)
+14:44:25 [INFO] Sync finished in 24.1s. OK=True
+14:44:25 [INFO] ==================================================
+15:14:01 [INFO] ==================================================
+15:14:01 [INFO] Sync started — 2026-03-04 15:14:01
+15:14:01 [INFO] Client ID: CLIENT003
+15:14:03 [INFO] DB connected.
+15:14:03 [INFO] Connected to DB and API.
+15:14:03 [INFO] Debtors: fetched 3138 rows
+15:14:04 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+15:14:16 [INFO] Debtors: created=3138 updated=0 (12.6s)
+15:14:16 [INFO] Firm Info: fetched 1 rows
+15:14:16 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+15:14:17 [INFO] Firm Info: created=1 updated=0 (1.6s)
+15:14:17 [INFO] Invoices: fetched 3 rows
+15:14:21 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+15:14:21 [INFO] Invoices: created=3 updated=0 (4.1s)
+15:14:21 [INFO] Sync finished in 20.1s. OK=True
+15:14:21 [INFO] ==================================================
+15:44:02 [INFO] ==================================================
+15:44:02 [INFO] Sync started — 2026-03-04 15:44:02
+15:44:02 [INFO] Client ID: CLIENT003
+15:44:03 [INFO] DB connected.
+15:44:03 [INFO] Connected to DB and API.
+15:44:03 [INFO] Debtors: fetched 3138 rows
+15:44:04 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+15:44:16 [INFO] Debtors: created=3138 updated=0 (12.9s)
+15:44:16 [INFO] Firm Info: fetched 1 rows
+15:44:16 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+15:44:17 [INFO] Firm Info: created=1 updated=0 (1.2s)
+15:44:17 [INFO] Invoices: fetched 3 rows
+15:44:18 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+15:44:18 [INFO] Invoices: created=3 updated=0 (1.4s)
+15:44:18 [INFO] Sync finished in 16.7s. OK=True
+15:44:18 [INFO] ==================================================
+16:14:02 [INFO] ==================================================
+16:14:02 [INFO] Sync started — 2026-03-04 16:14:02
+16:14:02 [INFO] Client ID: CLIENT003
+16:14:03 [INFO] DB connected.
+16:14:03 [INFO] Connected to DB and API.
+16:14:03 [INFO] Debtors: fetched 3138 rows
+16:14:04 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+16:14:16 [INFO] Debtors: created=3138 updated=0 (13.2s)
+16:14:16 [INFO] Firm Info: fetched 1 rows
+16:14:17 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+16:14:18 [INFO] Firm Info: created=1 updated=0 (1.5s)
+16:14:18 [INFO] Invoices: fetched 3 rows
+16:14:19 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+16:14:19 [INFO] Invoices: created=3 updated=0 (1.4s)
+16:14:19 [INFO] Sync finished in 17.7s. OK=True
+16:14:19 [INFO] ==================================================
+16:44:02 [INFO] ==================================================
+16:44:02 [INFO] Sync started — 2026-03-04 16:44:02
+16:44:02 [INFO] Client ID: CLIENT003
+16:44:03 [INFO] DB connected.
+16:44:03 [INFO] Connected to DB and API.
+16:44:03 [INFO] Debtors: fetched 3138 rows
+16:44:06 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+16:44:16 [INFO] Debtors: created=3138 updated=0 (13.6s)
+16:44:16 [INFO] Firm Info: fetched 1 rows
+16:44:17 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+16:44:18 [INFO] Firm Info: created=1 updated=0 (1.3s)
+16:44:18 [INFO] Invoices: fetched 3 rows
+16:44:18 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+16:44:19 [INFO] Invoices: created=3 updated=0 (1.4s)
+16:44:19 [INFO] Sync finished in 17.4s. OK=True
+16:44:19 [INFO] ==================================================
+17:14:02 [INFO] ==================================================
+17:14:02 [INFO] Sync started — 2026-03-04 17:14:02
+17:14:02 [INFO] Client ID: CLIENT003
+17:14:04 [INFO] DB connected.
+17:14:04 [INFO] Connected to DB and API.
+17:14:04 [INFO] Debtors: fetched 3138 rows
+17:14:04 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+17:14:15 [INFO] Debtors: created=3138 updated=0 (10.7s)
+17:14:15 [INFO] Firm Info: fetched 1 rows
+17:14:15 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+17:14:16 [INFO] Firm Info: created=1 updated=0 (1.2s)
+17:14:16 [INFO] Invoices: fetched 3 rows
+17:14:17 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+17:14:17 [INFO] Invoices: created=3 updated=0 (1.3s)
+17:14:17 [INFO] Sync finished in 15.6s. OK=True
+17:14:17 [INFO] ==================================================
+10:05:43 [INFO] V-Saver starting...
+10:05:43 [INFO] Client ID: CLIENT003
+10:35:44 [INFO] ==================================================
+10:35:44 [INFO] Sync started — 2026-03-05 10:35:44
+10:35:44 [INFO] Client ID: CLIENT003
+10:35:46 [INFO] DB connected.
+10:35:46 [INFO] Connected to DB and API.
+10:35:47 [INFO] Debtors: fetched 3138 rows
+10:35:48 [INFO]   Truncated 3140 records for client_id='CLIENT003' from acc_master_sync
+10:36:05 [INFO] Debtors: created=3138 updated=0 (18.5s)
+10:36:05 [INFO] Firm Info: fetched 1 rows
+10:36:06 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+10:36:08 [INFO] Firm Info: created=1 updated=0 (2.8s)
+10:36:08 [INFO] Invoices: fetched 3 rows
+10:36:10 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+10:36:11 [INFO] Invoices: created=3 updated=0 (3.2s)
+10:36:11 [INFO] Sync finished in 27.2s. OK=True
+10:36:11 [INFO] ==================================================
+11:05:44 [INFO] ==================================================
+11:05:44 [INFO] Sync started — 2026-03-05 11:05:44
+11:05:44 [INFO] Client ID: CLIENT003
+11:05:45 [INFO] DB connected.
+11:05:45 [INFO] Connected to DB and API.
+11:05:45 [INFO] Debtors: fetched 3138 rows
+11:05:46 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+11:05:58 [INFO] Debtors: created=3138 updated=0 (12.7s)
+11:05:58 [INFO] Firm Info: fetched 1 rows
+11:05:58 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+11:05:59 [INFO] Firm Info: created=1 updated=0 (1.2s)
+11:05:59 [INFO] Invoices: fetched 3 rows
+11:06:00 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+11:06:01 [INFO] Invoices: created=3 updated=0 (1.5s)
+11:06:01 [INFO] Sync finished in 17.0s. OK=True
+11:06:01 [INFO] ==================================================
+11:35:44 [INFO] ==================================================
+11:35:44 [INFO] Sync started — 2026-03-05 11:35:44
+11:35:44 [INFO] Client ID: CLIENT003
+11:35:45 [INFO] DB connected.
+11:35:45 [INFO] Connected to DB and API.
+11:35:45 [INFO] Debtors: fetched 3138 rows
+11:35:45 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+11:35:56 [INFO] Debtors: created=3138 updated=0 (11.5s)
+11:35:56 [INFO] Firm Info: fetched 1 rows
+11:35:57 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+11:35:57 [INFO] Firm Info: created=1 updated=0 (1.3s)
+11:35:57 [INFO] Invoices: fetched 3 rows
+11:35:58 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+11:36:02 [INFO] Invoices: created=3 updated=0 (4.2s)
+11:36:02 [INFO] Sync finished in 18.0s. OK=True
+11:36:02 [INFO] ==================================================
+12:05:44 [INFO] ==================================================
+12:05:44 [INFO] Sync started — 2026-03-05 12:05:44
+12:05:44 [INFO] Client ID: CLIENT003
+12:05:45 [INFO] DB connected.
+12:05:45 [INFO] Connected to DB and API.
+12:05:45 [INFO] Debtors: fetched 3138 rows
+12:05:48 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+12:06:00 [INFO] Debtors: created=3138 updated=0 (14.7s)
+12:06:00 [INFO] Firm Info: fetched 1 rows
+12:06:01 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+12:06:01 [INFO] Firm Info: created=1 updated=0 (1.3s)
+12:06:01 [INFO] Invoices: fetched 3 rows
+12:06:02 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+12:06:05 [INFO] Invoices: created=3 updated=0 (4.0s)
+12:06:05 [INFO] Sync finished in 21.5s. OK=True
+12:06:05 [INFO] ==================================================
+12:35:44 [INFO] ==================================================
+12:35:44 [INFO] Sync started — 2026-03-05 12:35:44
+12:35:44 [INFO] Client ID: CLIENT003
+12:35:45 [INFO] DB connected.
+12:35:45 [INFO] Connected to DB and API.
+12:35:45 [INFO] Debtors: fetched 3138 rows
+12:35:45 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+12:35:58 [INFO] Debtors: created=3138 updated=0 (13.0s)
+12:35:58 [INFO] Firm Info: fetched 1 rows
+12:35:58 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+12:35:59 [INFO] Firm Info: created=1 updated=0 (1.2s)
+12:35:59 [INFO] Invoices: fetched 3 rows
+12:35:59 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+12:36:00 [INFO] Invoices: created=3 updated=0 (1.3s)
+12:36:00 [INFO] Sync finished in 16.3s. OK=True
+12:36:00 [INFO] ==================================================
+13:05:44 [INFO] ==================================================
+13:05:44 [INFO] Sync started — 2026-03-05 13:05:44
+13:05:44 [INFO] Client ID: CLIENT003
+13:05:44 [INFO] DB connected.
+13:05:44 [INFO] Connected to DB and API.
+13:05:44 [INFO] Debtors: fetched 3138 rows
+13:05:45 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+13:05:59 [INFO] Debtors: created=3138 updated=0 (14.1s)
+13:05:59 [INFO] Firm Info: fetched 1 rows
+13:05:59 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+13:06:00 [INFO] Firm Info: created=1 updated=0 (1.2s)
+13:06:00 [INFO] Invoices: fetched 3 rows
+13:06:00 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+13:06:01 [INFO] Invoices: created=3 updated=0 (1.3s)
+13:06:01 [INFO] Sync finished in 17.3s. OK=True
+13:06:01 [INFO] ==================================================
+13:35:44 [INFO] ==================================================
+13:35:44 [INFO] Sync started — 2026-03-05 13:35:44
+13:35:44 [INFO] Client ID: CLIENT003
+13:35:46 [INFO] DB connected.
+13:35:46 [INFO] Connected to DB and API.
+13:35:46 [INFO] Debtors: fetched 3138 rows
+13:35:46 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+13:35:56 [INFO] Debtors: created=3138 updated=0 (10.4s)
+13:35:56 [INFO] Firm Info: fetched 1 rows
+13:35:57 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+13:35:57 [INFO] Firm Info: created=1 updated=0 (1.2s)
+13:35:57 [INFO] Invoices: fetched 3 rows
+13:35:58 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+13:35:59 [INFO] Invoices: created=3 updated=0 (1.2s)
+13:35:59 [INFO] Sync finished in 14.8s. OK=True
+13:35:59 [INFO] ==================================================
+14:05:44 [INFO] ==================================================
+14:05:44 [INFO] Sync started — 2026-03-05 14:05:44
+14:05:44 [INFO] Client ID: CLIENT003
+14:05:47 [INFO] DB connected.
+14:05:47 [INFO] Connected to DB and API.
+14:05:47 [INFO] Debtors: fetched 3138 rows
+14:05:48 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+14:06:05 [INFO] Debtors: created=3138 updated=0 (18.6s)
+14:06:05 [INFO] Firm Info: fetched 1 rows
+14:06:07 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+14:06:08 [INFO] Firm Info: created=1 updated=0 (2.7s)
+14:06:08 [INFO] Invoices: fetched 3 rows
+14:06:09 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+14:06:13 [INFO] Invoices: created=3 updated=0 (5.0s)
+14:06:13 [INFO] Sync finished in 29.0s. OK=True
+14:06:13 [INFO] ==================================================
+14:35:44 [INFO] ==================================================
+14:35:44 [INFO] Sync started — 2026-03-05 14:35:44
+14:35:44 [INFO] Client ID: CLIENT003
+14:35:46 [INFO] DB connected.
+14:35:46 [INFO] Connected to DB and API.
+14:35:46 [INFO] Debtors: fetched 3138 rows
+14:35:48 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+14:36:05 [INFO] Debtors: created=3138 updated=0 (19.6s)
+14:36:05 [INFO] Firm Info: fetched 1 rows
+14:36:08 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+14:36:10 [INFO] Firm Info: created=1 updated=0 (4.2s)
+14:36:10 [INFO] Invoices: fetched 3 rows
+14:36:11 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+14:36:14 [INFO] Invoices: created=3 updated=0 (4.5s)
+14:36:14 [INFO] Sync finished in 30.2s. OK=True
+14:36:14 [INFO] ==================================================
+14:48:19 [INFO] V-Saver starting...
+14:48:19 [INFO] Client ID: CLIENT003
+14:48:28 [INFO] ==================================================
+14:48:28 [INFO] Sync started — 2026-03-05 14:48:28
+14:48:28 [INFO] Client ID: CLIENT003
+14:48:29 [INFO] V-Saver starting...
+14:48:29 [INFO] Client ID: CLIENT003
+14:48:31 [INFO] DB connected.
+14:48:31 [INFO] Connected to DB and API.
+14:48:33 [INFO] Debtors: fetched 20524 rows
+14:48:33 [INFO]   Truncated 3138 records for client_id='CLIENT003' from acc_master_sync
+14:50:12 [INFO] Debtors: created=20524 updated=0 (100.7s)
+14:50:12 [INFO] Firm Info: fetched 1 rows
+14:50:13 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+14:50:14 [INFO] Firm Info: created=1 updated=0 (2.3s)
+14:50:16 [INFO] Invoices: fetched 15457 rows
+14:50:17 [INFO]   Truncated 3 records for client_id='CLIENT003' from acc_invmast_sync
+14:51:27 [INFO] Invoices: created=15457 updated=0 (73.0s)
+14:51:27 [INFO] Sync finished in 179.5s. OK=True
+14:51:27 [INFO] ==================================================
+15:02:24 [INFO] V-Saver exited.
+15:02:31 [INFO] V-Saver exited.
+15:18:20 [INFO] ==================================================
+15:18:20 [INFO] Sync started — 2026-03-05 15:18:20
+15:18:20 [INFO] Client ID: CLIENT003
+15:18:22 [INFO] DB connected.
+15:18:22 [INFO] Connected to DB and API.
+15:18:23 [INFO] Debtors: fetched 20524 rows
+15:18:24 [INFO]   Truncated 20524 records for client_id='CLIENT003' from acc_master_sync
+15:20:10 [INFO] Debtors: created=20524 updated=0 (108.0s)
+15:20:10 [INFO] Firm Info: fetched 1 rows
+15:20:12 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+15:20:13 [INFO] Firm Info: created=1 updated=0 (2.6s)
+15:20:14 [INFO] Invoices: fetched 15457 rows
+15:20:15 [INFO]   Truncated 15457 records for client_id='CLIENT003' from acc_invmast_sync
+15:21:35 [INFO] Invoices: created=15457 updated=0 (82.3s)
+15:21:35 [INFO] Sync finished in 195.0s. OK=True
+15:21:35 [INFO] ==================================================
+15:48:20 [INFO] ==================================================
+15:48:20 [INFO] Sync started — 2026-03-05 15:48:20
+15:48:20 [INFO] Client ID: CLIENT003
+15:48:22 [INFO] DB connected.
+15:48:22 [INFO] Connected to DB and API.
+15:48:23 [INFO] Debtors: fetched 20524 rows
+15:48:24 [INFO]   Truncated 20524 records for client_id='CLIENT003' from acc_master_sync
+15:50:25 [INFO] Debtors: created=20524 updated=0 (122.8s)
+15:50:25 [INFO] Firm Info: fetched 1 rows
+15:50:26 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+15:50:28 [INFO] Firm Info: created=1 updated=0 (2.7s)
+15:50:28 [INFO] Invoices: fetched 15457 rows
+15:50:30 [INFO]   Truncated 15457 records for client_id='CLIENT003' from acc_invmast_sync
+15:51:54 [INFO] Invoices: created=15457 updated=0 (86.0s)
+15:51:54 [INFO] Sync finished in 213.2s. OK=True
+15:51:54 [INFO] ==================================================
+16:18:20 [INFO] ==================================================
+16:18:20 [INFO] Sync started — 2026-03-05 16:18:20
+16:18:20 [INFO] Client ID: CLIENT003
+16:18:22 [INFO] DB connected.
+16:18:22 [INFO] Connected to DB and API.
+16:18:22 [INFO] Debtors: fetched 20524 rows
+16:18:25 [INFO]   Truncated 20524 records for client_id='CLIENT003' from acc_master_sync
+16:19:45 [INFO] Debtors: created=20524 updated=0 (83.6s)
+16:19:45 [INFO] Firm Info: fetched 1 rows
+16:19:48 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+16:19:49 [INFO] Firm Info: created=1 updated=0 (3.4s)
+16:19:49 [INFO] Invoices: fetched 15457 rows
+16:19:50 [INFO]   Truncated 15457 records for client_id='CLIENT003' from acc_invmast_sync
+16:20:47 [INFO] Invoices: created=15457 updated=0 (58.0s)
+16:20:47 [INFO] Sync finished in 146.5s. OK=True
+16:20:47 [INFO] ==================================================
+16:48:20 [INFO] ==================================================
+16:48:20 [INFO] Sync started — 2026-03-05 16:48:20
+16:48:20 [INFO] Client ID: CLIENT003
+16:48:21 [INFO] DB connected.
+16:48:21 [INFO] Connected to DB and API.
+16:48:21 [INFO] Debtors: fetched 20524 rows
+16:48:22 [INFO]   Truncated 20524 records for client_id='CLIENT003' from acc_master_sync
+16:49:36 [INFO] Debtors: created=20524 updated=0 (74.5s)
+16:49:36 [INFO] Firm Info: fetched 1 rows
+16:49:36 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+16:49:37 [INFO] Firm Info: created=1 updated=0 (1.2s)
+16:49:37 [INFO] Invoices: fetched 15457 rows
+16:49:38 [INFO]   Truncated 15457 records for client_id='CLIENT003' from acc_invmast_sync
+16:50:33 [INFO] Invoices: created=15457 updated=0 (56.7s)
+16:50:33 [INFO] Sync finished in 133.2s. OK=True
+16:50:33 [INFO] ==================================================
+17:18:20 [INFO] ==================================================
+17:18:20 [INFO] Sync started — 2026-03-05 17:18:20
+17:18:20 [INFO] Client ID: CLIENT003
+17:18:21 [INFO] DB connected.
+17:18:21 [INFO] Connected to DB and API.
+17:18:21 [INFO] Debtors: fetched 20524 rows
+17:18:22 [INFO]   Truncated 20524 records for client_id='CLIENT003' from acc_master_sync
+17:19:34 [INFO] Debtors: created=20524 updated=0 (72.8s)
+17:19:34 [INFO] Firm Info: fetched 1 rows
+17:19:34 [INFO]   Truncated 1 records for client_id='CLIENT003' from misel_sync
+17:19:35 [INFO] Firm Info: created=1 updated=0 (1.1s)
+17:19:35 [INFO] Invoices: fetched 15457 rows
+17:19:36 [INFO]   Truncated 15457 records for client_id='CLIENT003' from acc_invmast_sync
+17:20:28 [INFO] Invoices: created=15457 updated=0 (53.1s)
+17:20:28 [INFO] Sync finished in 127.7s. OK=True
+17:20:28 [INFO] ==================================================
+11:01:53 [INFO] V-Saver starting...
+11:04:04 [INFO] V-Saver starting...
+11:04:04 [INFO] Checking license for client_id: H2FWWQPIZFOZT ...
+11:04:07 [INFO] V-Saver starting...
+11:04:07 [INFO] Checking license for client_id: H2FWWQPIZFOZT ...
+11:04:07 [INFO] V-Saver starting...
+11:04:07 [INFO] Checking license for client_id: H2FWWQPIZFOZT ...
+11:04:08 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Company='' Corporate=''
+11:04:08 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Company='' Corporate=''
+11:04:08 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Company='' Corporate=''
+11:04:20 [INFO] ==================================================
+11:04:20 [INFO] Sync started — 2026-03-09 11:04:20
+11:04:20 [INFO] Client ID: H2FWWQPIZFOZT
+11:04:22 [ERROR] DB connection error: ('08001', '[08001] [SAP][ODBC Driver][SQL Anywhere]Database server not found (-100) (SQLDriverConnect)')
+11:08:20 [INFO] V-Saver starting...
+11:08:20 [INFO] Checking license for client_id: H2FWWQPIZFOZT ...
+11:08:21 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Company='' Corporate=''
+11:09:02 [INFO] ==================================================
+11:09:02 [INFO] Sync started — 2026-03-09 11:09:02
+11:09:02 [INFO] Client ID: H2FWWQPIZFOZT
+11:09:04 [INFO] DB connected.
+11:09:04 [INFO] Connected to DB and API.
+11:09:04 [INFO] Debtors: fetched 20524 rows
+11:09:05 [INFO]   Truncated 0 records for client_id='H2FWWQPIZFOZT' from acc_master_sync
+11:10:29 [INFO] Debtors: created=20524 updated=0 (85.2s)
+11:10:29 [INFO] Firm Info: fetched 1 rows
+11:10:30 [INFO]   Truncated 0 records for client_id='H2FWWQPIZFOZT' from misel_sync
+11:10:30 [INFO] Firm Info: created=1 updated=0 (1.2s)
+11:10:31 [INFO] Invoices: fetched 11296 rows
+11:10:31 [INFO]   Truncated 0 records for client_id='H2FWWQPIZFOZT' from acc_invmast_sync
+11:11:21 [INFO] Invoices: created=11296 updated=0 (51.2s)
+11:11:21 [INFO] Sync finished in 139.4s. OK=True
+11:11:21 [INFO] ==================================================
+11:14:08 [INFO] V-Saver exited.
+11:14:12 [INFO] V-Saver exited.
+11:14:14 [INFO] V-Saver exited.
+11:14:18 [INFO] V-Saver exited.
+11:16:51 [INFO] V-Saver starting...
+11:16:51 [INFO] Checking license for client_id: H2FWWQPIZFOZT ...
+11:16:52 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Shop='VCARE MART' Corporate='VCARE MART' 
+11:17:01 [INFO] ==================================================
+11:17:01 [INFO] Sync started — 2026-03-09 11:17:01
+11:17:01 [INFO] Client ID: H2FWWQPIZFOZT
+11:17:03 [INFO] DB connected.
+11:17:03 [INFO] Connected to DB and API.
+11:17:03 [INFO] Debtors: fetched 20524 rows
+11:17:04 [INFO]   Truncated 20524 records for client_id='H2FWWQPIZFOZT' from acc_master_sync
+11:18:24 [INFO] Debtors: created=20524 updated=0 (81.1s)
+11:18:24 [INFO] Firm Info: fetched 1 rows
+11:18:25 [INFO]   Truncated 1 records for client_id='H2FWWQPIZFOZT' from misel_sync
+11:18:25 [INFO] Firm Info: created=1 updated=0 (1.5s)
+11:18:25 [INFO] Invoices: fetched 11296 rows
+11:18:26 [INFO]   Truncated 11296 records for client_id='H2FWWQPIZFOZT' from acc_invmast_sync
+11:19:07 [INFO] Invoices: created=11296 updated=0 (42.2s)
+11:19:07 [INFO] Sync finished in 126.7s. OK=True
+11:19:07 [INFO] ==================================================
+11:19:29 [INFO] V-Saver exited.
+11:19:58 [INFO] V-Saver starting...
+11:19:58 [INFO] Checking license for client_id: H2FWWQPIZFOZTE ...
+11:20:00 [ERROR] License INVALID: client_id 'H2FWWQPIZFOZTE' was not found in the IMC license platform.
+Please contact IMC to activate your license.
+11:24:48 [INFO] V-Saver starting...
+11:24:53 [INFO] ==================================================
+11:24:53 [INFO] Sync started — 2026-03-09 11:24:53
+11:24:53 [INFO] Client ID: H2FWWQPIZFOZTE
+11:24:53 [INFO] Checking license against IMC platform...
+11:24:54 [ERROR] License INVALID: client_id 'H2FWWQPIZFOZTE' was not found in the IMC license platform.
+Please contact IMC to activate your license.
+11:25:21 [INFO] V-Saver exited.
+11:25:37 [INFO] V-Saver starting...
+11:27:45 [INFO] ==================================================
+11:27:45 [INFO] Sync started — 2026-03-09 11:27:45
+11:27:45 [INFO] Client ID: H2FWWQPIZFOZT
+11:27:45 [INFO] Checking license against IMC platform...
+11:27:45 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Shop='VCARE MART' Corporate='VCARE MART' 
+11:27:47 [INFO] DB connected.
+11:27:47 [INFO] Connected to DB and API.
+11:27:48 [INFO] Debtors: fetched 20524 rows
+11:27:48 [INFO]   Truncated 20524 records for client_id='H2FWWQPIZFOZT' from acc_master_sync
+11:29:02 [INFO] Debtors: created=20524 updated=0 (75.4s)
+11:29:03 [INFO] Firm Info: fetched 1 rows
+11:29:03 [INFO]   Truncated 1 records for client_id='H2FWWQPIZFOZT' from misel_sync
+11:29:04 [INFO] Firm Info: created=1 updated=0 (1.2s)
+11:29:04 [INFO] Invoices: fetched 11296 rows
+11:29:05 [INFO]   Truncated 11296 records for client_id='H2FWWQPIZFOZT' from acc_invmast_sync
+11:29:53 [INFO] Invoices: created=11296 updated=0 (49.5s)
+11:29:53 [INFO] Sync finished in 128.6s. OK=True
+11:29:53 [INFO] ==================================================
+11:55:37 [INFO] ==================================================
+11:55:37 [INFO] Sync started — 2026-03-09 11:55:37
+11:55:37 [INFO] Client ID: H2FWWQPIZFOZT
+11:55:37 [INFO] Checking license against IMC platform...
+11:55:38 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Shop='VCARE MART' Corporate='VCARE MART' 
+11:55:39 [INFO] DB connected.
+11:55:39 [INFO] Connected to DB and API.
+11:55:40 [INFO] Debtors: fetched 20524 rows
+11:55:43 [INFO]   Truncated 20524 records for client_id='H2FWWQPIZFOZT' from acc_master_sync
+11:57:02 [INFO] Debtors: created=20524 updated=0 (83.3s)
+11:57:02 [INFO] Firm Info: fetched 1 rows
+11:57:03 [INFO]   Truncated 1 records for client_id='H2FWWQPIZFOZT' from misel_sync
+11:57:04 [INFO] Firm Info: created=1 updated=0 (1.2s)
+11:57:04 [INFO] Invoices: fetched 11296 rows
+11:57:05 [INFO]   Truncated 11296 records for client_id='H2FWWQPIZFOZT' from acc_invmast_sync
+11:57:50 [INFO] Invoices: created=11296 updated=0 (46.5s)
+11:57:50 [INFO] Sync finished in 132.9s. OK=True
+11:57:50 [INFO] ==================================================
+12:21:46 [INFO] V-Saver exited.
+12:22:01 [INFO] V-Saver starting...
+12:22:04 [INFO] ==================================================
+12:22:04 [INFO] Sync started — 2026-03-09 12:22:04
+12:22:04 [INFO] Client ID: H2FWWQPIZFOZTE
+12:22:04 [INFO] Checking license against IMC platform...
+12:22:05 [ERROR] License INVALID: client_id 'H2FWWQPIZFOZTE' was not found in the IMC license platform.
+Please contact IMC to activate your license.
+12:52:01 [INFO] ==================================================
+12:52:01 [INFO] Sync started — 2026-03-09 12:52:01
+12:52:01 [INFO] Client ID: H2FWWQPIZFOZTE
+12:52:01 [INFO] Checking license against IMC platform...
+12:52:02 [ERROR] License INVALID: client_id 'H2FWWQPIZFOZTE' was not found in the IMC license platform.
+Please contact IMC to activate your license.
+13:22:01 [INFO] ==================================================
+13:22:01 [INFO] Sync started — 2026-03-09 13:22:01
+13:22:01 [INFO] Client ID: H2FWWQPIZFOZTE
+13:22:01 [INFO] Checking license against IMC platform...
+13:22:02 [ERROR] License INVALID: client_id 'H2FWWQPIZFOZTE' was not found in the IMC license platform.
+Please contact IMC to activate your license.
+13:52:01 [INFO] ==================================================
+13:52:01 [INFO] Sync started — 2026-03-09 13:52:01
+13:52:01 [INFO] Client ID: H2FWWQPIZFOZTE
+13:52:01 [INFO] Checking license against IMC platform...
+13:52:02 [ERROR] License INVALID: client_id 'H2FWWQPIZFOZTE' was not found in the IMC license platform.
+Please contact IMC to activate your license.
+14:07:15 [INFO] V-Saver starting...
+14:07:24 [INFO] ==================================================
+14:07:24 [INFO] Sync started — 2026-03-09 14:07:24
+14:07:24 [INFO] Client ID: H2FWWQPIZFOZT
+14:07:24 [INFO] Checking license against IMC platform...
+14:07:28 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Shop='VCARE MART' Corporate='VCARE MART' 
+14:07:29 [INFO] DB connected.
+14:07:29 [INFO] Connected to DB and API.
+14:07:29 [INFO] Debtors: fetched 20524 rows
+14:07:30 [INFO]   Truncated 20524 records for client_id='H2FWWQPIZFOZT' from acc_master_sync
+14:08:56 [INFO] Debtors: created=20524 updated=0 (87.1s)
+14:08:56 [INFO] Firm Info: fetched 1 rows
+14:08:57 [INFO]   Truncated 1 records for client_id='H2FWWQPIZFOZT' from misel_sync
+14:08:58 [INFO] Firm Info: created=1 updated=0 (1.7s)
+14:08:59 [INFO] Invoices: fetched 11296 rows
+14:08:59 [INFO]   Truncated 11296 records for client_id='H2FWWQPIZFOZT' from acc_invmast_sync
+14:09:50 [INFO] Invoices: created=11296 updated=0 (52.4s)
+14:09:50 [INFO] Sync finished in 146.3s. OK=True
+14:09:50 [INFO] ==================================================
+14:17:24 [INFO] V-Saver exited.
+14:17:27 [INFO] V-Saver exited.
+14:21:58 [INFO] V-Saver starting...
+14:22:19 [INFO] ==================================================
+14:22:19 [INFO] Sync started — 2026-03-09 14:22:19
+14:22:19 [INFO] Client ID: H2FWWQPIZFOZT
+14:22:19 [INFO] Checking license against IMC platform...
+14:22:22 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Shop='VCARE MART' Corporate='VCARE MART' 
+14:22:23 [INFO] DB connected.
+14:22:23 [INFO] Connected to DB and API.
+14:22:24 [INFO] Debtors: fetched 20524 rows
+14:22:24 [INFO]   Truncated 20524 records for client_id='H2FWWQPIZFOZT' from acc_master_sync
+14:23:41 [INFO] Debtors: created=20524 updated=0 (77.7s)
+14:23:41 [INFO] Firm Info: fetched 1 rows
+14:23:42 [INFO]   Truncated 1 records for client_id='H2FWWQPIZFOZT' from misel_sync
+14:23:42 [INFO] Firm Info: created=1 updated=0 (1.2s)
+14:23:43 [INFO] Invoices: fetched 11296 rows
+14:23:45 [INFO]   Truncated 11296 records for client_id='H2FWWQPIZFOZT' from acc_invmast_sync
+14:24:28 [INFO] Invoices: created=11296 updated=0 (45.7s)
+14:24:28 [INFO] Sync finished in 128.7s. OK=True
+14:24:28 [INFO] ==================================================
+14:51:59 [INFO] ==================================================
+14:51:59 [INFO] Sync started — 2026-03-09 14:51:59
+14:51:59 [INFO] Client ID: H2FWWQPIZFOZT
+14:51:59 [INFO] Checking license against IMC platform...
+14:52:00 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Shop='VCARE MART' Corporate='VCARE MART' 
+14:52:00 [INFO] DB connected.
+14:52:00 [INFO] Connected to DB and API.
+14:52:01 [INFO] Debtors: fetched 20524 rows
+14:52:01 [INFO]   Truncated 20524 records for client_id='H2FWWQPIZFOZT' from acc_master_sync
+14:53:24 [INFO] Debtors: created=20524 updated=0 (83.7s)
+14:53:24 [INFO] Firm Info: fetched 1 rows
+14:53:25 [INFO]   Truncated 1 records for client_id='H2FWWQPIZFOZT' from misel_sync
+14:53:25 [INFO] Firm Info: created=1 updated=0 (1.3s)
+14:53:26 [INFO] Invoices: fetched 11296 rows
+14:53:26 [INFO]   Truncated 11296 records for client_id='H2FWWQPIZFOZT' from acc_invmast_sync
+14:54:12 [INFO] Invoices: created=11296 updated=0 (46.1s)
+14:54:12 [INFO] Sync finished in 132.7s. OK=True
+14:54:12 [INFO] ==================================================
+15:21:59 [INFO] ==================================================
+15:21:59 [INFO] Sync started — 2026-03-09 15:21:59
+15:21:59 [INFO] Client ID: H2FWWQPIZFOZT
+15:21:59 [INFO] Checking license against IMC platform...
+15:22:00 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Shop='VCARE MART' Corporate='VCARE MART' 
+15:22:00 [INFO] DB connected.
+15:22:00 [INFO] Connected to DB and API.
+15:22:01 [INFO] Debtors: fetched 20524 rows
+15:22:04 [INFO]   Truncated 20524 records for client_id='H2FWWQPIZFOZT' from acc_master_sync
+15:23:20 [INFO] Debtors: created=20524 updated=0 (79.5s)
+15:23:20 [INFO] Firm Info: fetched 1 rows
+15:23:21 [INFO]   Truncated 1 records for client_id='H2FWWQPIZFOZT' from misel_sync
+15:23:21 [INFO] Firm Info: created=1 updated=0 (1.2s)
+15:23:22 [INFO] Invoices: fetched 11296 rows
+15:23:22 [INFO]   Truncated 11296 records for client_id='H2FWWQPIZFOZT' from acc_invmast_sync
+15:24:02 [INFO] Invoices: created=11296 updated=0 (40.5s)
+15:24:02 [INFO] Sync finished in 122.8s. OK=True
+15:24:02 [INFO] ==================================================
+15:51:59 [INFO] ==================================================
+15:51:59 [INFO] Sync started — 2026-03-09 15:51:59
+15:51:59 [INFO] Client ID: H2FWWQPIZFOZT
+15:51:59 [INFO] Checking license against IMC platform...
+15:52:00 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Shop='VCARE MART' Corporate='VCARE MART' 
+15:52:00 [INFO] DB connected.
+15:52:00 [INFO] Connected to DB and API.
+15:52:01 [INFO] Debtors: fetched 20524 rows
+15:52:01 [INFO]   Truncated 20524 records for client_id='H2FWWQPIZFOZT' from acc_master_sync
+15:53:14 [INFO] Debtors: created=20524 updated=0 (73.9s)
+15:53:14 [INFO] Firm Info: fetched 1 rows
+15:53:15 [INFO]   Truncated 1 records for client_id='H2FWWQPIZFOZT' from misel_sync
+15:53:16 [INFO] Firm Info: created=1 updated=0 (1.3s)
+15:53:16 [INFO] Invoices: fetched 11296 rows
+15:53:16 [INFO]   Truncated 11296 records for client_id='H2FWWQPIZFOZT' from acc_invmast_sync
+15:53:55 [INFO] Invoices: created=11296 updated=0 (39.1s)
+15:53:55 [INFO] Sync finished in 115.7s. OK=True
+15:53:55 [INFO] ==================================================
+16:21:59 [INFO] ==================================================
+16:21:59 [INFO] Sync started — 2026-03-09 16:21:59
+16:21:59 [INFO] Client ID: H2FWWQPIZFOZT
+16:21:59 [INFO] Checking license against IMC platform...
+16:22:00 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Shop='VCARE MART' Corporate='VCARE MART' 
+16:22:00 [INFO] DB connected.
+16:22:00 [INFO] Connected to DB and API.
+16:22:01 [INFO] Debtors: fetched 20524 rows
+16:22:01 [INFO]   Truncated 20524 records for client_id='H2FWWQPIZFOZT' from acc_master_sync
+16:23:19 [INFO] Debtors: created=20524 updated=0 (78.9s)
+16:23:19 [INFO] Firm Info: fetched 1 rows
+16:23:23 [INFO]   Truncated 1 records for client_id='H2FWWQPIZFOZT' from misel_sync
+16:23:23 [INFO] Firm Info: created=1 updated=0 (4.2s)
+16:23:24 [INFO] Invoices: fetched 11296 rows
+16:23:24 [INFO]   Truncated 11296 records for client_id='H2FWWQPIZFOZT' from acc_invmast_sync
+16:24:13 [INFO] Invoices: created=11296 updated=0 (49.4s)
+16:24:13 [INFO] Sync finished in 133.9s. OK=True
+16:24:13 [INFO] ==================================================
+16:47:47 [INFO] ==================================================
+16:47:47 [INFO] Sync started — 2026-03-09 16:47:47
+16:47:47 [INFO] Client ID: H2FWWQPIZFOZT
+16:47:47 [INFO] Checking license against IMC platform...
+16:47:48 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Shop='VCARE MART' Corporate='VCARE MART' 
+16:47:49 [INFO] DB connected.
+16:47:49 [INFO] Connected to DB and API.
+16:47:50 [INFO] Debtors: fetched 20524 rows
+16:47:51 [INFO]   Truncated 20524 records for client_id='H2FWWQPIZFOZT' from acc_master_sync
+16:49:34 [INFO] Debtors: created=20524 updated=0 (104.2s)
+16:49:34 [INFO] Firm Info: fetched 1 rows
+16:49:35 [INFO]   Truncated 1 records for client_id='H2FWWQPIZFOZT' from misel_sync
+16:49:36 [INFO] Firm Info: created=1 updated=0 (2.1s)
+16:49:37 [INFO] Invoices: fetched 11296 rows
+16:49:37 [INFO]   Truncated 11296 records for client_id='H2FWWQPIZFOZT' from acc_invmast_sync
+16:50:04 [INFO] V-Saver exited.
+16:50:07 [ERROR]   Batch 10 failed: main thread is not in main loop
+16:50:07 [ERROR]   Batch 11 failed: main thread is not in main loop
+16:50:08 [ERROR]   Batch 12 failed: main thread is not in main loop
+16:50:09 [ERROR]   Batch 13 failed: main thread is not in main loop
+16:50:10 [ERROR]   Batch 14 failed: main thread is not in main loop
+16:50:11 [ERROR]   Batch 15 failed: main thread is not in main loop
+16:50:12 [ERROR]   Batch 16 failed: main thread is not in main loop
+16:50:13 [ERROR]   Batch 17 failed: main thread is not in main loop
+16:50:14 [ERROR]   Batch 18 failed: main thread is not in main loop
+16:50:15 [ERROR]   Batch 19 failed: main thread is not in main loop
+16:50:16 [ERROR]   Batch 20 failed: main thread is not in main loop
+16:50:18 [ERROR]   Batch 21 failed: main thread is not in main loop
+16:50:19 [ERROR]   Batch 22 failed: main thread is not in main loop
+16:50:20 [ERROR]   Batch 23 failed: main thread is not in main loop
+16:50:36 [INFO] V-Saver starting...
+16:50:40 [INFO] ==================================================
+16:50:40 [INFO] Sync started — 2026-03-09 16:50:40
+16:50:40 [INFO] Client ID: H2FWWQPIZFOZT
+16:50:40 [INFO] Checking license against IMC platform...
+16:50:42 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Shop='VCARE MART' Corporate='VCARE MART' 
+16:50:44 [INFO] DB connected.
+16:50:44 [INFO] Connected to DB and API.
+16:50:45 [INFO] Debtors: fetched 20524 rows
+16:50:46 [INFO]   Truncated 20524 records for client_id='H2FWWQPIZFOZT' from acc_master_sync
+16:52:30 [INFO] Debtors: created=20524 updated=0 (105.7s)
+16:52:30 [INFO] Firm Info: fetched 1 rows
+16:52:31 [INFO]   Truncated 1 records for client_id='H2FWWQPIZFOZT' from misel_sync
+16:52:32 [INFO] Firm Info: created=1 updated=0 (2.1s)
+16:52:33 [INFO] Invoices: fetched 11296 rows
+16:52:36 [INFO]   Truncated 5000 records for client_id='H2FWWQPIZFOZT' from acc_invmast_sync
+16:53:31 [INFO] Invoices: created=11296 updated=0 (58.8s)
+16:53:31 [INFO] Sync finished in 170.7s. OK=True
+16:53:31 [INFO] ==================================================
+17:20:37 [INFO] ==================================================
+17:20:37 [INFO] Sync started — 2026-03-09 17:20:37
+17:20:37 [INFO] Client ID: H2FWWQPIZFOZT
+17:20:37 [INFO] Checking license against IMC platform...
+17:20:39 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Shop='VCARE MART' Corporate='VCARE MART' 
+17:20:41 [INFO] DB connected.
+17:20:41 [INFO] Connected to DB and API.
+17:20:42 [INFO] Debtors: fetched 20524 rows
+17:20:44 [INFO]   Truncated 20524 records for client_id='H2FWWQPIZFOZT' from acc_master_sync
+17:23:07 [INFO] Debtors: created=20524 updated=0 (146.0s)
+17:23:07 [INFO] Firm Info: fetched 1 rows
+17:23:09 [INFO]   Truncated 1 records for client_id='H2FWWQPIZFOZT' from misel_sync
+17:23:11 [INFO] Firm Info: created=1 updated=0 (4.1s)
+17:23:12 [INFO] Invoices: fetched 11296 rows
+17:23:14 [INFO]   Truncated 11296 records for client_id='H2FWWQPIZFOZT' from acc_invmast_sync
+17:24:31 [INFO] Invoices: created=11296 updated=0 (79.3s)
+17:24:31 [INFO] Sync finished in 234.1s. OK=True
+17:24:31 [INFO] ==================================================
+17:50:37 [INFO] ==================================================
+17:50:37 [INFO] Sync started — 2026-03-09 17:50:37
+17:50:37 [INFO] Client ID: H2FWWQPIZFOZT
+17:50:37 [INFO] Checking license against IMC platform...
+17:50:39 [INFO] License validated: client_id 'H2FWWQPIZFOZT' is active. Shop='VCARE MART' Corporate='VCARE MART' 
+17:50:43 [INFO] DB connected.
+17:50:43 [INFO] Connected to DB and API.
+17:50:44 [INFO] Debtors: fetched 20524 rows
+17:50:46 [INFO]   Truncated 20524 records for client_id='H2FWWQPIZFOZT' from acc_master_sync
+17:53:08 [INFO] Debtors: created=20524 updated=0 (145.0s)
+17:53:08 [INFO] Firm Info: fetched 1 rows
+17:53:11 [INFO]   Truncated 1 records for client_id='H2FWWQPIZFOZT' from misel_sync
+17:53:13 [INFO] Firm Info: created=1 updated=0 (4.4s)
+17:53:14 [INFO] Invoices: fetched 11296 rows
+17:53:16 [INFO]   Truncated 11296 records for client_id='H2FWWQPIZFOZT' from acc_invmast_sync
+17:54:35 [INFO] Invoices: created=11296 updated=0 (82.3s)
+17:54:35 [INFO] Sync finished in 238.4s. OK=True
+17:54:35 [INFO] ==================================================
+18:02:12 [INFO] V-Saver exited.
